@@ -2,7 +2,9 @@
 
 **Backend systems, document processing, and infrastructure.**
 
-I'm a final-year Computer Engineering student. In 2026 I worked on PC deployment, server prep and network setup at Kanematsu Electronics (Thailand). I graduate in March or April 2027 and I'm looking for an infrastructure and automation role.
+I'm a final-year Computer Engineering student. In 2026 I worked on PC deployment, server prep and network setup at Kanematsu Electronics (Thailand).
+
+**Looking for:** an infrastructure and automation role. I graduate in March or April 2027.
 
 **[Portfolio and case studies](https://ratthabhumi.github.io/Portfolio/)**, [LinkedIn](https://www.linkedin.com/in/ratthabhumi-peansukmanee/) or [Fastwork](https://fastwork.com/user/hiamew)
 
@@ -97,3 +99,7 @@ Node.js, MCP, Windows AppContainer
 **Backend:** Python, FastAPI, PostgreSQL<br>
 **Machine learning:** PyTorch, XGBoost<br>
 **Infrastructure:** Windows Server, PowerShell, Docker Compose, Cisco Catalyst
+
+## Contact
+
+Hiring for infrastructure or automation? Message me on [LinkedIn](https://www.linkedin.com/in/ratthabhumi-peansukmanee/). For freelance work, use [Fastwork](https://fastwork.com/user/hiamew).
