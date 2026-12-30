@@ -1,62 +1,41 @@
-<p align="center">
-  <a href="https://ratthabhumi.github.io/Portfolio/"><img src="assets/header.png" alt="I build systems. I prove they work. Ratthabhumi Peansukmanee." width="100%"></a>
-</p>
+<a href="https://ratthabhumi.github.io/Portfolio/"><picture><source media="(max-width: 600px)" srcset="assets/header-small.webp"><img src="assets/header.webp" width="100%" alt="I build systems. I prove they work. Ratthabhumi Peansukmanee, final-year Computer Engineering student at KMITL, Bangkok."></picture></a>
 
-I'm a final-year Computer Engineering student at KMITL in Bangkok. I build backend systems, document AI and infrastructure tools, mostly in Python. In 2026 I did a cooperative education placement at Kanematsu Electronics (Thailand), where I worked on PC deployment, server preparation and network setup.
+I build backend systems, document AI and infrastructure tools, mostly in Python. In 2026 I worked on PC deployment, server preparation and network setup at Kanematsu Electronics (Thailand). I graduate in March to April 2027 and am looking for an infrastructure and automation role.
 
-I graduate in March to April 2027 and I'm looking for an infrastructure and automation role.
+**[See the full case studies on my portfolio](https://ratthabhumi.github.io/Portfolio/)**
 
-**[Portfolio](https://ratthabhumi.github.io/Portfolio/)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/ratthabhumi-peansukmanee/)** &nbsp;·&nbsp; **[Fastwork](https://fastwork.com/user/hiamew)**
+<picture><source media="(max-width: 600px)" srcset="assets/how-i-work-small.webp"><img src="assets/how-i-work.webp" width="100%" alt="How I work. The original stays: the source file, the raw event and the first result stay unchanged, so a mistake can be traced. Weak spots get reported: each project says what is built, what is tested and what is not checked yet. A person decides: I set the requirements and the architecture, and I accept the work only when the evidence holds."></picture>
 
-## How I work
-
-- **Keep the evidence.** The original file, the raw event and the first result stay unchanged, so a mistake can be traced.
-- **Report the weak spots.** Each project lists what is built, what is tested, and what I have not checked yet.
-- **Authority stays with a person.** I use AI coding tools. I set the requirements and the architecture, and I decide when the evidence is good enough to accept the work.
+I use AI coding tools for implementation. What gets built, how it is tested and whether it is accepted are my decisions.
 
 ## Selected work
 
-<a href="https://github.com/Ratthabhumi/OCR_Center"><img src="assets/ocr-center.png" alt="OCR_Center, showing a slide beside the text and formulas read from it" width="100%"></a>
+<a href="https://github.com/Ratthabhumi/OCR_Center"><picture><source media="(max-width: 600px)" srcset="assets/ocr-center-small.webp"><img src="assets/ocr-center.webp" width="100%" alt="OCR_Center: a slide on the left, and the text and formulas read from it on the right, waiting for a person to check them"></picture></a>
 
-**[OCR_Center](https://github.com/Ratthabhumi/OCR_Center)** reads images and PDFs through a web UI, a REST API and MCP tools. On 30 of my own photographed slides, the OpenThai engine misread 4.7% of characters and Tesseract misread 50.1%. Invoices and paper scans are not measured yet.<br>
-[Benchmark and its limits](https://github.com/Ratthabhumi/OCR_Center/blob/main/docs/benchmark.md) · [Verification run](https://github.com/Ratthabhumi/OCR_Center/blob/main/docs/VERIFICATION.md) · [Live demo](https://ocr-center-demo.onrender.com) (takes about a minute to start)
+**[OCR_Center](https://github.com/Ratthabhumi/OCR_Center)** reads Thai and English documents and keeps the original beside the result. One pipeline serves a web UI, a REST API and MCP tools.<br>
+On 30 photographed slides its OpenThai engine misread 4.7% of characters, against 50.1% for Tesseract. Invoices and paper scans are not measured. [Benchmark](https://github.com/Ratthabhumi/OCR_Center/blob/main/docs/benchmark.md) or [live demo](https://ocr-center-demo.onrender.com) (slow to start)
 
-<br>
+<a href="https://github.com/Ratthabhumi/DeepTraffic"><picture><source media="(max-width: 600px)" srcset="assets/deeptraffic-small.webp"><img src="assets/deeptraffic.webp" width="100%" alt="DeepTraffic: one week of hourly traffic against its forecast range. 138 of 167 hours landed inside the range and the 29 misses are marked in red."></picture></a>
 
-<a href="https://github.com/Ratthabhumi/DeepTraffic"><img src="assets/deeptraffic.png" alt="DeepTraffic, showing an hourly forecast with its 90% range" width="100%"></a>
+**[DeepTraffic](https://github.com/Ratthabhumi/DeepTraffic)** forecasts the next hour of highway traffic and says how wrong it might be. I compared a neural network with XGBoost on a test year scored once, and XGBoost won by a little.<br>
+Its 90% range held 90.3% of the time over that year. The week above did worse, at 83%. [Results](https://github.com/Ratthabhumi/DeepTraffic#forecast-results) or [live app](https://deeptraffic.vercel.app)
 
-**[DeepTraffic](https://github.com/Ratthabhumi/DeepTraffic)** forecasts the next hour of traffic on a US highway and gives a range. Over a test year scored once, the range held 90.3% of the time and the average error was about half that of the best simple baseline. XGBoost slightly beat my neural network, and the README says so.<br>
-[Test results](https://github.com/Ratthabhumi/DeepTraffic#forecast-results) · [Dataset audit](https://github.com/Ratthabhumi/DeepTraffic/blob/main/reports/dataset_audit.md) · [Live app](https://deeptraffic.vercel.app)
+<a href="https://github.com/Ratthabhumi/-SEED"><img src="assets/seed.jpg" width="100%" alt="-SEED: Stone Age combat, with the mission panel, health bar and minimap"></a>
 
-<br>
+**[-SEED](https://github.com/Ratthabhumi/-SEED)** is a browser survival game that takes a civilization from stone tools to space. The simulation runs without the renderer, so tests can replay the same seed and inputs and compare the results.<br>
+It is in development, with no public release. [Architecture](https://github.com/Ratthabhumi/-SEED/blob/main/docs/ARCHITECTURE.md) or [tests](https://github.com/Ratthabhumi/-SEED/tree/main/tests)
 
-<a href="https://github.com/Ratthabhumi/-SEED"><img src="assets/seed.jpg" alt="-SEED, showing Stone Age combat with the mission panel and minimap" width="100%"></a>
+<a href="https://ratthabhumi.github.io/Portfolio/projects/chat-hand/"><picture><source media="(max-width: 600px)" srcset="assets/chat-hand-small.webp"><img src="assets/chat-hand.webp" width="100%" alt="Chat_HAND: ChatGPT can ask, I approve on the PC, and only then a coding agent runs in a Windows sandbox that writes to one project folder"></picture></a>
 
-**[-SEED](https://github.com/Ratthabhumi/-SEED)** is a browser survival game that takes a civilization from stone tools to space. The simulation runs without the renderer, so the same seed and inputs can be replayed and compared in tests. It is in development and has no public release.<br>
-[Architecture](https://github.com/Ratthabhumi/-SEED/blob/main/docs/ARCHITECTURE.md) · [World generation](https://github.com/Ratthabhumi/-SEED/blob/main/docs/PROCEDURAL_GENERATION.md) · [Tests](https://github.com/Ratthabhumi/-SEED/tree/main/tests)
+**[Chat_HAND](https://ratthabhumi.github.io/Portfolio/projects/chat-hand/)** lets ChatGPT start coding agents on my PC, but only inside a sandbox and only with my approval.<br>
+It is a private prototype for one PC, so the source is closed. [Public case study](https://ratthabhumi.github.io/Portfolio/projects/chat-hand/)
 
-<br>
+## Tools I have used in this work
 
-<a href="https://ratthabhumi.github.io/Portfolio/projects/chat-hand/"><img src="assets/chat-hand.png" alt="Chat_HAND: ChatGPT asks, I approve on the PC, and an agent runs in a sandbox" width="100%"></a>
+**Backend and data:** Python, FastAPI, PostgreSQL, Redis<br>
+**Machine learning:** PyTorch, XGBoost, scikit-learn, Tesseract<br>
+**Infrastructure:** Docker Compose, Windows Server, PowerShell, Cisco Catalyst
 
-**[Chat_HAND](https://ratthabhumi.github.io/Portfolio/projects/chat-hand/)** lets ChatGPT start coding agents on my PC. Each job needs my local approval or a limited grant I made earlier, and runs in a sandbox that reaches one project folder. The source is private, so this links to a public case study.
+## Contact
 
-<br>
-
-<a href="https://github.com/Ratthabhumi/EIMS"><img src="assets/eims.png" alt="EIMS, showing collected Windows events and the finding for each one" width="100%"></a>
-
-**[EIMS](https://github.com/Ratthabhumi/EIMS)** was my cooperative education project. A USB tool collects Windows event logs offline, and a web platform imports them, skips duplicates and links each finding to its event. It is a finished academic prototype and was never a production system.<br>
-[Case study](https://ratthabhumi.github.io/Portfolio/projects/eims/) · [Search benchmark](https://github.com/Ratthabhumi/EIMS/blob/main/docs/BENCHMARK_RESULTS.md)
-
-## What I work with
-
-- **Backend and data:** Python, FastAPI, PostgreSQL, Redis (OCR_Center, EIMS)
-- **Machine learning:** PyTorch, XGBoost, scikit-learn, Tesseract (DeepTraffic, OCR_Center)
-- **Agents and integration:** MCP, Node.js, REST APIs, Windows sandboxing (Chat_HAND, OCR_Center)
-- **Frontend and games:** TypeScript, Next.js, Phaser (EIMS, -SEED)
-- **Delivery:** Docker Compose, GitHub Actions, pytest, Playwright (OCR_Center, DeepTraffic, -SEED)
-- **Infrastructure:** Windows Server, PowerShell, Cisco Catalyst, FortiGate (Kanematsu placement)
-
-## What I'm interested in
-
-Infrastructure automation, document AI for Thai, safe limits for software agents, and simulations that can be replayed exactly.
+[LinkedIn](https://www.linkedin.com/in/ratthabhumi-peansukmanee/) or [Fastwork](https://fastwork.com/user/hiamew)
