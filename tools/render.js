@@ -23,7 +23,7 @@ const anuphan = (s) => uri(`node_modules/@fontsource-variable/anuphan/files/anup
     img: { portrait: uri('src/assets/people/portrait.png', 'image/png'), scan: uri('src/assets/projects/ocr-center/invoice-scan.png', 'image/png') },
     data: { ocr: JSON.parse(read('src/data/ocr-scan.json')), week: JSON.parse(read('src/data/deeptraffic-week.json')) },
   });
-  for (const id of ['header', 'header-small', 'ocr-center', 'deeptraffic', 'chat-hand', 'eims']) await page.locator('#' + id).screenshot({ path: `${out}/${id}.png` });
+  for (const id of ['header', 'header-small', 'ocr-center', 'deeptraffic', 'chat-hand']) await page.locator('#' + id).screenshot({ path: `${out}/${id}.png` });
   // Text that spills out of its plate is a bug, so fail instead of shipping it.
   const spill = await page.evaluate(() => [...document.querySelectorAll('.plate')].filter((p) => p.scrollHeight > p.clientHeight || p.scrollWidth > p.clientWidth).map((p) => p.id));
   await browser.close();
