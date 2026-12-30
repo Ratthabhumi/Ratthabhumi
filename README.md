@@ -26,22 +26,6 @@ Turns Thai and English documents into text you can correct and search, and never
 
 <br clear="both">
 
-### DeepTraffic
-
-Forecasts the next hour of highway traffic, and says how wrong the forecast might be.
-
-<a href="https://ratthabhumi.github.io/Portfolio/projects/deeptraffic/"><picture><source media="(max-width: 1199px)" srcset="assets/deeptraffic.webp"><source srcset="assets/deeptraffic.webp 2x"><img align="right" src="assets/deeptraffic.webp" alt="One week of hourly traffic drawn over its forecast range. 138 of 167 hours are inside the range and the 29 misses are red."></picture></a>
-
-**My part:** the data audit, the time split and a test year that is scored only once.
-
-**How it works:** I compared a PyTorch network with XGBoost and two simple baselines. XGBoost won by a little.
-
-**Evidence:** the 90% range held 90.3% of the time over the [test year](https://github.com/Ratthabhumi/DeepTraffic#forecast-results). The week shown did worse, at 83%.
-
-[Case study](https://ratthabhumi.github.io/Portfolio/projects/deeptraffic/), [code](https://github.com/Ratthabhumi/DeepTraffic) or [live app](https://deeptraffic.vercel.app)
-
-<br clear="both">
-
 ### EIMS
 
 Collects Windows event logs from a PC with no network, and links every finding to its event.
@@ -55,6 +39,22 @@ Collects Windows event logs from a PC with no network, and links every finding t
 **Evidence:** 37 import tests pass, with a mocked database and analyzer. It is a finished academic prototype and never ran in production.
 
 [Case study](https://ratthabhumi.github.io/Portfolio/projects/eims/) or [code](https://github.com/Ratthabhumi/EIMS)
+
+<br clear="both">
+
+### DeepTraffic
+
+Forecasts the next hour of highway traffic, and says how wrong the forecast might be.
+
+<a href="https://ratthabhumi.github.io/Portfolio/projects/deeptraffic/"><picture><source media="(max-width: 1199px)" srcset="assets/deeptraffic.webp"><source srcset="assets/deeptraffic.webp 2x"><img align="right" src="assets/deeptraffic.webp" alt="One week of hourly traffic drawn over its forecast range. 138 of 167 hours are inside the range and the 29 misses are red."></picture></a>
+
+**My part:** the data audit, the time split and a test year that is scored only once.
+
+**How it works:** I compared a PyTorch network with XGBoost and two simple baselines. XGBoost won by a little.
+
+**Evidence:** the 90% range held 90.3% of the time over the [test year](https://github.com/Ratthabhumi/DeepTraffic#forecast-results). The week shown did worse, at 83%.
+
+[Case study](https://ratthabhumi.github.io/Portfolio/projects/deeptraffic/), [code](https://github.com/Ratthabhumi/DeepTraffic) or [live app](https://deeptraffic.vercel.app)
 
 <br clear="both">
 
