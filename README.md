@@ -4,9 +4,10 @@
 Backend Systems · Infrastructure · Automation<br>
 KMITL · Expected Graduation: April 2027
 
-I'm a final-year Computer Engineering student. In 2026 I worked on PC deployment, server prep and network setup at Kanematsu Electronics (Thailand).
+I'm a final-year Computer Engineering student. In 2026 I worked on PC deployment, server prep and network setup 
+at Kanematsu Electronics (Thailand).
 
-**Looking for:** an infrastructure and automation role.
+**Looking for:** an Infrastructure Engineering, Systems Engineering, Backend Development and IT Automation.
 
 **[Portfolio and case studies](https://ratthabhumi.github.io/Portfolio/)**, [LinkedIn](https://www.linkedin.com/in/ratthabhumi-peansukmanee/) or [Fastwork](https://fastwork.com/user/hiamew)
 
