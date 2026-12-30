@@ -4,8 +4,8 @@
 Backend Systems | Infrastructure | Automation<br>
 KMITL | Expected Graduation: April 2027
 
-I'm a final-year Computer Engineering student. In 2026 I worked on PC deployment, server prep and network setup 
-at Kanematsu Electronics (Thailand).
+I'm a final-year Computer Engineering student. In 2026 I worked on PC deployment and migration, Microsoft 365 setup, 
+switches and firewalls at Kanematsu Electronics (Thailand).
 
 **Looking for:** an Infrastructure Engineering, Systems Engineering, Backend Development and IT Automation.
 
