@@ -1,43 +1,87 @@
-<a href="https://ratthabhumi.github.io/Portfolio/"><picture><source media="(max-width: 600px)" srcset="assets/header-small.webp"><img src="assets/header.webp" width="100%" alt="I build systems. I prove they work. Ratthabhumi Peansukmanee, final-year Computer Engineering student at KMITL, Bangkok."></picture></a>
+<picture><source media="(max-width: 600px)" srcset="assets/header-small.webp"><img src="assets/header.webp" width="100%" alt="I build systems. I prove they work. Ratthabhumi Peansukmanee, Computer Engineering, KMITL, Bangkok."></picture>
 
-I build backend systems, document AI and infrastructure tools, mostly in Python. In 2026 I worked on PC deployment, server preparation and network setup at Kanematsu Electronics (Thailand). I graduate in March to April 2027 and am looking for an infrastructure and automation role.
+**Backend systems, document processing, and infrastructure.**
 
-**[See the full case studies on my portfolio](https://ratthabhumi.github.io/Portfolio/)**
+I am a final-year Computer Engineering student. In 2026 I worked on PC deployment, server preparation and network setup at Kanematsu Electronics (Thailand). I graduate in March to April 2027 and am looking for an infrastructure and automation role.
 
-<picture><source media="(max-width: 600px)" srcset="assets/how-i-work-small.webp"><img src="assets/how-i-work.webp" width="100%" alt="How I work. The original stays: the source file, the raw event and the first result stay unchanged, so a mistake can be traced. Weak spots get reported: each project says what is built, what is tested and what is not checked yet. A person decides: I set the requirements and the architecture, and I accept the work only when the evidence holds."></picture>
-
-I use AI coding tools for implementation. What gets built, how it is tested and whether it is accepted are my decisions.
+**[Portfolio and case studies](https://ratthabhumi.github.io/Portfolio/)**, [LinkedIn](https://www.linkedin.com/in/ratthabhumi-peansukmanee/) or [Fastwork](https://fastwork.com/user/hiamew)
 
 ## Selected work
 
-<a href="https://github.com/Ratthabhumi/OCR_Center"><picture><source media="(max-width: 600px)" srcset="assets/ocr-center-small.webp"><img src="assets/ocr-center.webp" width="100%" alt="OCR_Center: a slide on the left, and the text and formulas read from it on the right, waiting for a person to check them"></picture></a>
+In each picture, red marks the point where the work gets checked.
 
-**[OCR_Center](https://github.com/Ratthabhumi/OCR_Center)** reads Thai and English documents and keeps the original beside the result. One pipeline serves a web UI, a REST API and MCP tools.<br>
-On 30 photographed slides its OpenThai engine misread 4.7% of characters, against 50.1% for Tesseract. Invoices and paper scans are not measured. [Benchmark](https://github.com/Ratthabhumi/OCR_Center/blob/main/docs/benchmark.md) or [live demo](https://ocr-center-demo.onrender.com) (slow to start)
+<a href="https://ratthabhumi.github.io/Portfolio/projects/ocr-center/"><picture><source media="(max-width: 1199px)" srcset="assets/ocr-center.webp"><source srcset="assets/ocr-center.webp 2x"><img align="right" src="assets/ocr-center.webp" alt="Part of a scanned Thai and English invoice. Each line OCR_Center read has a box, and the line with the lowest confidence, 93.2, is red."></picture></a>
 
-<a href="https://github.com/Ratthabhumi/DeepTraffic"><picture><source media="(max-width: 600px)" srcset="assets/deeptraffic-small.webp"><img src="assets/deeptraffic.webp" width="100%" alt="DeepTraffic: one week of hourly traffic against its forecast range. 138 of 167 hours landed inside the range and the 29 misses are marked in red."></picture></a>
+### OCR_Center
 
-**[DeepTraffic](https://github.com/Ratthabhumi/DeepTraffic)** forecasts the next hour of highway traffic and says how wrong it might be. I compared a neural network with XGBoost on a test year scored once, and XGBoost won by a little.<br>
-Its 90% range held 90.3% of the time over that year. The week above did worse, at 83%. [Results](https://github.com/Ratthabhumi/DeepTraffic#forecast-results) or [live app](https://deeptraffic.vercel.app)
+Turns Thai and English documents into text you can correct and search, and never changes the original file.
 
-<a href="https://github.com/Ratthabhumi/-SEED"><img src="assets/seed.jpg" width="100%" alt="-SEED: Stone Age combat, with the mission panel, health bar and minimap"></a>
+**My part:** the scope, the architecture and the acceptance tests.
 
-**[-SEED](https://github.com/Ratthabhumi/-SEED)** is a browser survival game that takes a civilization from stone tools to space. The simulation runs without the renderer, so tests can replay the same seed and inputs and compare the results.<br>
-It is in development, with no public release. [Architecture](https://github.com/Ratthabhumi/-SEED/blob/main/docs/ARCHITECTURE.md) or [tests](https://github.com/Ratthabhumi/-SEED/tree/main/tests)
+**How it works:** one FastAPI and PostgreSQL pipeline serves a web UI, a REST API and MCP tools. It reads with OpenThai OCR or Tesseract.
 
-<a href="https://ratthabhumi.github.io/Portfolio/projects/chat-hand/"><picture><source media="(max-width: 600px)" srcset="assets/chat-hand-small.webp"><img src="assets/chat-hand.webp" width="100%" alt="Chat_HAND: ChatGPT can ask, I approve on the PC, and only then a coding agent runs in a Windows sandbox that writes to one project folder"></picture></a>
+**Evidence:** on 30 photographed slides, OpenThai read 4.7% of characters wrong and Tesseract 50.1%. Real invoices are [not measured yet](https://github.com/Ratthabhumi/OCR_Center/blob/main/docs/benchmark.md).
 
-**[Chat_HAND](https://ratthabhumi.github.io/Portfolio/projects/chat-hand/)** lets ChatGPT start coding agents on my PC, but only inside a sandbox and only with my approval.<br>
-It is a private prototype for one PC, so the source is closed. [Public case study](https://ratthabhumi.github.io/Portfolio/projects/chat-hand/)
+[Case study](https://ratthabhumi.github.io/Portfolio/projects/ocr-center/), [code](https://github.com/Ratthabhumi/OCR_Center) or [live demo](https://ocr-center-demo.onrender.com) (slow to start)
 
-**Also:** [EIMS](https://github.com/Ratthabhumi/EIMS), my cooperative education project, collects Windows event logs from a PC with no network and links each finding to its event. It is a finished academic prototype. [Case study](https://ratthabhumi.github.io/Portfolio/projects/eims/)
+<br clear="both">
+
+<a href="https://ratthabhumi.github.io/Portfolio/projects/deeptraffic/"><picture><source media="(max-width: 1199px)" srcset="assets/deeptraffic.webp"><source srcset="assets/deeptraffic.webp 2x"><img align="right" src="assets/deeptraffic.webp" alt="One week of hourly traffic drawn over its forecast range. 138 of 167 hours are inside the range and the 29 misses are red."></picture></a>
+
+### DeepTraffic
+
+Forecasts the next hour of highway traffic, and says how wrong the forecast might be.
+
+**My part:** the data audit, the time split and a test year that is scored only once.
+
+**How it works:** I compared a PyTorch network with XGBoost and two simple baselines. XGBoost won by a little.
+
+**Evidence:** the 90% range held 90.3% of the time over the [test year](https://github.com/Ratthabhumi/DeepTraffic#forecast-results). The week shown did worse, at 83%.
+
+[Case study](https://ratthabhumi.github.io/Portfolio/projects/deeptraffic/), [code](https://github.com/Ratthabhumi/DeepTraffic) or [live app](https://deeptraffic.vercel.app)
+
+<br clear="both">
+
+<a href="https://ratthabhumi.github.io/Portfolio/projects/eims/"><picture><source media="(max-width: 1199px)" srcset="assets/eims.webp"><source srcset="assets/eims.webp 2x"><img align="right" src="assets/eims.webp" alt="The same report of 18 Windows events imported twice. The first import stores 18 new events and the second stores 0."></picture></a>
+
+### EIMS
+
+Collects Windows event logs from a PC with no network, and links every finding to its event.
+
+**My part:** the whole prototype, as my cooperative education project.
+
+**How it works:** a USB auditor gathers the logs offline. A FastAPI, PostgreSQL and Redis platform imports, deduplicates and explains them.
+
+**Evidence:** 37 import tests pass, with a mocked database and analyzer. It is a finished academic prototype and never ran in production.
+
+[Case study](https://ratthabhumi.github.io/Portfolio/projects/eims/) or [code](https://github.com/Ratthabhumi/EIMS)
+
+<br clear="both">
+
+<a href="https://ratthabhumi.github.io/Portfolio/projects/chat-hand/"><picture><source media="(max-width: 1199px)" srcset="assets/chat-hand.webp"><source srcset="assets/chat-hand.webp 2x"><img align="right" src="assets/chat-hand.webp" alt="ChatGPT asks for one job, I approve it on the PC, and only then it runs in a sandbox that can write to one folder."></picture></a>
+
+### Chat_HAND
+
+Lets ChatGPT start jobs on my PC, but only inside a sandbox and only with my approval.
+
+**My part:** the security rules, the approval model and each milestone.
+
+**How it works:** a Node.js control plane ties each job to one project, waits for approval, then runs it in a Windows sandbox.
+
+**Evidence:** the security test suites pass, but one check in the full suite still fails. It is a private prototype for one PC, so the code is closed.
+
+[Case study](https://ratthabhumi.github.io/Portfolio/projects/chat-hand/)
+
+<br clear="both">
+
+## More work
+
+**[-SEED](https://github.com/Ratthabhumi/-SEED)** is a browser survival game in TypeScript. The simulation runs without the renderer, so tests can replay a seed and compare results. It is still in development.
+
+**[Bitlocker_Check](https://github.com/Ratthabhumi/Bitlocker_Check)** is a PowerShell tool on a USB stick that encrypts drive C: with BitLocker, checks the result and saves the evidence.
 
 ## Tools I have used in this work
 
 **Backend and data:** Python, FastAPI, PostgreSQL, Redis<br>
 **Machine learning:** PyTorch, XGBoost, scikit-learn, Tesseract<br>
 **Infrastructure:** Docker Compose, Windows Server, PowerShell, Cisco Catalyst
-
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/ratthabhumi-peansukmanee/) or [Fastwork](https://fastwork.com/user/hiamew)

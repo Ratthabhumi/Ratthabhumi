@@ -1,8 +1,9 @@
-# Trims the 1px capture seam and writes each PNG in the folder as WebP. Needs Pillow.
-import pathlib, sys
+"""Turn the rendered PNGs into WebP: python3 tools/pack.py <png folder> assets (needs Pillow)."""
+import pathlib
+import sys
+
 from PIL import Image
 
-for f in pathlib.Path(sys.argv[1]).glob("*.png"):
-    im = Image.open(f).convert("RGB")
-    im.crop((0, 3, im.width, im.height - 3)).save(f.with_suffix(".webp"), quality=88, method=6)
-    f.unlink()
+source, target = map(pathlib.Path, sys.argv[1:3])
+for png in sorted(source.glob("*.png")):
+    Image.open(png).convert("RGB").save(target / f"{png.stem}.webp", quality=88, method=6)
