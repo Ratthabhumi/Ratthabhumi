@@ -8,6 +8,8 @@ I'm a final-year Computer Engineering student. In 2026 I worked on PC deployment
 
 **[Portfolio and case studies](https://ratthabhumi.github.io/Portfolio/)**, [LinkedIn](https://www.linkedin.com/in/ratthabhumi-peansukmanee/) or [Fastwork](https://fastwork.com/user/hiamew)
 
+<picture><source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/animation/terminal-small.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/animation/terminal.webp"><source media="(max-width: 600px)" srcset="assets/animation/terminal-small.gif"><img src="assets/animation/terminal.gif" width="100%" alt="A terminal with a portrait drawn in text. About: software, AI systems, infrastructure. Next: OCR_Center accuracy on real invoices, a DeepTraffic user test with 5 to 8 people, encrypted off-site backups for the home server. Proof: 90.3% of 8,665 DeepTraffic test hours fell inside the forecast range."></picture>
+
 ## <img src="assets/icons/folder-code.svg" alt="" height="16"> Selected work
 
 ### OCR_Center
@@ -23,6 +25,10 @@ The public demo reading a synthetic invoice. OpenThai missed two numbers, so a s
 1. Upload a document.
 2. OCR reads each line and scores how sure it is.
 3. I fix mistakes next to the original. The first reading is kept.
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/demos/ocr-center.webp"><img src="assets/demos/ocr-center.gif" width="100%" alt="A blurry synthetic invoice is uploaded and read. The total line scores 90 but the word Total is misread. It is corrected next to the original and the page is saved as checked."></picture>
+
+This one is a local run with Tesseract and a synthetic invoice. The total line scored 90 and still had a wrong word.
 
 Character error rate (CER), lower is better: on 30 slide photos, OpenThai had 4.7% and Tesseract 50.1%. On 30 screenshots it was closer, 9.4% and 13.7%. I only skimmed the reference text, and real invoices aren't measured yet ([benchmark](https://github.com/Ratthabhumi/OCR_Center/blob/main/docs/benchmark.md)).
 
@@ -58,6 +64,14 @@ Predicts the next hour of highway traffic and gives a range, not just one number
 2. Use a later year to set how wide the range should be.
 3. Test once on a year the models never saw.
 
+<details><summary>Watch one day, hour by hour</summary><br>
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/demos/deeptraffic.webp"><img src="assets/demos/deeptraffic.gif" width="100%" alt="DeepTraffic forecasts 15 May 2018 one hour ahead, from 05:00 to 17:00. For 17:00 it says 6,501 vehicles, range 6,137 to 6,864. The real count was 6,548."></picture>
+
+A replay of recorded traffic from the test year, not a live feed. Red squares are hours the range missed.
+
+</details>
+
 The network's 90% range held the real count in 90.3% of 8,665 [test hours](https://github.com/Ratthabhumi/DeepTraffic#forecast-results), from October 2017 to September 2018. The week in the picture was a bad one, at 83%.
 
 <img src="assets/badges/pytorch.svg" alt="PyTorch" height="20"> <img src="assets/badges/xgboost.svg" alt="XGBoost" height="20"> <img src="assets/badges/scikit-learn.svg" alt="scikit-learn" height="20">
@@ -92,6 +106,14 @@ A private prototype that I use on one PC. One check in the full test suite still
 [-SEED](https://github.com/Ratthabhumi/-SEED), a browser survival game that goes from stone tools to space. Still in development.<br>
 [Bitlocker_Check](https://github.com/Ratthabhumi/Bitlocker_Check), a USB tool that encrypts drive C: and saves proof that it worked.
 
+<details><summary>Watch the Bitlocker_Check test run</summary><br>
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/demos/bitlocker-check.webp"><img src="assets/demos/bitlocker-check.gif" width="100%" alt="Output of the Bitlocker_Check end-to-end simulation, five scenarios, 25 checks passed and 0 failed."></picture>
+
+The Windows encryption command is simulated here, so no real drive is touched. All 25 checks passed.
+
+</details>
+
 ## <img src="assets/icons/wrench.svg" alt="" height="16"> Tools
 
 **Backend**<br>
@@ -106,3 +128,5 @@ A private prototype that I use on one PC. One check in the full test suite still
 ## <img src="assets/icons/mail.svg" alt="" height="16"> Contact
 
 Hiring for infrastructure or automation? Message me on [LinkedIn](https://www.linkedin.com/in/ratthabhumi-peansukmanee/). For freelance work, use [Fastwork](https://fastwork.com/user/hiamew).
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ratthabhumi/Ratthabhumi/output/snake-dark.svg"><img src="https://raw.githubusercontent.com/Ratthabhumi/Ratthabhumi/output/snake.svg" width="100%" alt="A snake eating the squares of my GitHub contribution graph from the past year."></picture>

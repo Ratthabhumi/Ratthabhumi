@@ -1,0 +1,45 @@
+name: Contribution snake
+
+on:
+  schedule:
+    - cron: "0 0 * * 1"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/snake.yml]
+
+permissions: {}
+
+concurrency: snake
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?color_snake=#d92d1a&color_dots=#e6ebfa,#b9c7fb,#7f98f6,#2447e8,#10182b
+            dist/snake-dark.svg?color_snake=#5cd69a&color_dots=#10182b,#24357a,#2447e8,#7f98f6,#dce3ff
+
+      # The pictures live on their own branch, so main keeps only real changes.
+      - name: Save to the output branch
+        run: |
+          mv dist "$RUNNER_TEMP/snake"
+          if git fetch --depth 1 origin output; then
+            git switch -c output FETCH_HEAD
+          else
+            git switch --orphan output
+          fi
+          cp "$RUNNER_TEMP"/snake/*.svg .
+          git add snake.svg snake-dark.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -m "Update contribution snake"
+          git push origin output
