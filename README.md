@@ -1,10 +1,12 @@
 <picture><source media="(max-width: 600px)" srcset="assets/header-small.webp"><img src="assets/header.webp" width="100%" alt="I build systems. I prove they work. Ratthabhumi Peansukmanee, Computer Engineering, KMITL, Bangkok."></picture>
 
-**Backend systems, document processing, and infrastructure.**
+**Computer Engineering Student**<br>
+Backend Systems · Infrastructure · Automation<br>
+KMITL · Expected Graduation: April 2027
 
 I'm a final-year Computer Engineering student. In 2026 I worked on PC deployment, server prep and network setup at Kanematsu Electronics (Thailand).
 
-**Looking for:** an infrastructure and automation role. I graduate in March or April 2027.
+**Looking for:** an infrastructure and automation role.
 
 **[Portfolio and case studies](https://ratthabhumi.github.io/Portfolio/)**, [LinkedIn](https://www.linkedin.com/in/ratthabhumi-peansukmanee/) or [Fastwork](https://fastwork.com/user/hiamew)
 
@@ -21,12 +23,14 @@ OCR makes mistakes in Thai and English documents, and they are hard to spot. OCR
 **Tested:** on 30 slide photos, OpenThai got 4.7% of characters wrong and Tesseract 50.1%.<br>
 **Limit:** accuracy on real invoices isn't measured yet. The invoice above is synthetic.
 
-<picture><img src="assets/badges/python.svg" height="22" alt="Python"></picture> <picture><img src="assets/badges/fastapi.svg" height="22" alt="FastAPI"></picture> <picture><img src="assets/badges/postgresql.svg" height="22" alt="PostgreSQL"></picture>
+<a href="https://docs.python.org/3/"><img src="assets/badges/python.svg" height="22" align="absmiddle" alt="Python documentation"></a> <a href="https://fastapi.tiangolo.com/"><img src="assets/badges/fastapi.svg" height="22" align="absmiddle" alt="FastAPI documentation"></a> <a href="https://www.postgresql.org/docs/"><img src="assets/badges/postgresql.svg" height="22" align="absmiddle" alt="PostgreSQL documentation"></a>
 
-[Case study](https://ratthabhumi.github.io/Portfolio/projects/ocr-center/), [code](https://github.com/Ratthabhumi/OCR_Center) or [live demo](https://ocr-center-demo.onrender.com) (slow to start)
+[Read case study](https://ratthabhumi.github.io/Portfolio/projects/ocr-center/) · [Browse source code](https://github.com/Ratthabhumi/OCR_Center) · [Open live demo](https://ocr-center-demo.onrender.com) (slow to start)
+
+Inside: the workflow, a demo and the benchmark.
 
 <details>
-<summary><picture><img src="assets/notes/details.svg" align="middle" alt="View technical details"></picture>&nbsp; workflow, demo and benchmark</summary>
+<summary><picture><img src="assets/notes/details.svg" align="absmiddle" alt="Explore technical details"></picture></summary>
 <br>
 
 1. Upload a document.
@@ -47,19 +51,25 @@ The numbers are character error rates (CER). On 30 screenshots it was closer, 9.
 
 When a Windows PC has no network, its event logs are stuck on it. EIMS, my cooperative education project, brings them out on a USB drive and shows what went wrong.
 
-<picture><source media="(max-width: 767px)" srcset="assets/notes/eims-small.webp"><img src="assets/notes/eims.webp" width="100%" alt="The EIMS Log Analyzer page: 117 logs analysed, 61 critical errors, a daily trend, a chart of event types and the analysis history."></picture>
+<picture><source media="(max-width: 767px)" srcset="assets/notes/eims-small.webp"><img src="assets/notes/eims.webp" width="100%" alt="The EIMS Log Analyzer page: 117 logs analysed, 61 critical errors, a daily trend and a chart of event types."></picture>
 
 **Limit:** a finished prototype that never ran in production. The dashboard shows development data.
 
-<picture><img src="assets/badges/fastapi.svg" height="22" alt="FastAPI"></picture> <picture><img src="assets/badges/postgresql.svg" height="22" alt="PostgreSQL"></picture> <picture><img src="assets/badges/redis.svg" height="22" alt="Redis"></picture> <picture><img src="assets/badges/next-js.svg" height="22" alt="Next.js"></picture>
+<a href="https://fastapi.tiangolo.com/"><img src="assets/badges/fastapi.svg" height="22" align="absmiddle" alt="FastAPI documentation"></a> <a href="https://www.postgresql.org/docs/"><img src="assets/badges/postgresql.svg" height="22" align="absmiddle" alt="PostgreSQL documentation"></a> <a href="https://redis.io/docs/latest/"><img src="assets/badges/redis.svg" height="22" align="absmiddle" alt="Redis documentation"></a> <a href="https://nextjs.org/docs"><img src="assets/badges/next-js.svg" height="22" align="absmiddle" alt="Next.js documentation"></a>
 
-[Case study](https://ratthabhumi.github.io/Portfolio/projects/eims/) or [code](https://github.com/Ratthabhumi/EIMS)
+[Read case study](https://ratthabhumi.github.io/Portfolio/projects/eims/) · [Browse source code](https://github.com/Ratthabhumi/EIMS)
+
+Inside: the path from an offline PC to a finding, and the full dashboard.
 
 <details>
-<summary><picture><img src="assets/notes/details.svg" align="middle" alt="View technical details"></picture>&nbsp; from an offline PC to a finding</summary>
+<summary><picture><img src="assets/notes/details.svg" align="absmiddle" alt="Explore technical details"></picture></summary>
 <br>
 
 <picture><source media="(max-width: 700px)" srcset="assets/eims-flow-small.svg"><img src="assets/eims-flow.svg" width="100%" alt="On the offline PC, a USB auditor reads event logs and saves a JSON report on the USB drive. On the EIMS server, the import API finds or adds the asset, a SHA-256 key skips events already saved, and PostgreSQL stores the rest. The analyzer takes at most 10 new events, worst first, and saves findings. The dashboard shows each finding with its event."></picture>
+
+The full dashboard, with development data:
+
+<picture><img src="assets/eims.webp" width="100%" alt="The whole EIMS Log Analyzer page, with the analysis history below the charts."></picture>
 
 </details>
 
@@ -72,12 +82,14 @@ A traffic forecast with one number hides how wrong it can be. DeepTraffic predic
 **Tested:** the network's 90% range held the real count in 90.3% of 8,665 [test hours](https://github.com/Ratthabhumi/DeepTraffic#forecast-results).<br>
 **Limit:** the week above was a bad one, at 83%. It's past data, not a live feed.
 
-<picture><img src="assets/badges/pytorch.svg" height="22" alt="PyTorch"></picture> <picture><img src="assets/badges/xgboost.svg" height="22" alt="XGBoost"></picture> <picture><img src="assets/badges/scikit-learn.svg" height="22" alt="scikit-learn"></picture>
+<a href="https://docs.pytorch.org/docs/stable/index.html"><img src="assets/badges/pytorch.svg" height="22" align="absmiddle" alt="PyTorch documentation"></a> <a href="https://xgboost.readthedocs.io/en/stable/"><img src="assets/badges/xgboost.svg" height="22" align="absmiddle" alt="XGBoost documentation"></a> <a href="https://scikit-learn.org/stable/"><img src="assets/badges/scikit-learn.svg" height="22" align="absmiddle" alt="scikit-learn documentation"></a>
 
-[Case study](https://ratthabhumi.github.io/Portfolio/projects/deeptraffic/), [code](https://github.com/Ratthabhumi/DeepTraffic) or [live app](https://deeptraffic.vercel.app)
+[Read case study](https://ratthabhumi.github.io/Portfolio/projects/deeptraffic/) · [Browse source code](https://github.com/Ratthabhumi/DeepTraffic) · [Open live demo](https://deeptraffic.vercel.app)
+
+Inside: the method, and one day hour by hour.
 
 <details>
-<summary><picture><img src="assets/notes/details.svg" align="middle" alt="View technical details"></picture>&nbsp; method, and one day hour by hour</summary>
+<summary><picture><img src="assets/notes/details.svg" align="absmiddle" alt="Explore technical details"></picture></summary>
 <br>
 
 1. Learn from past hourly counts on one US highway.
@@ -100,17 +112,33 @@ Letting ChatGPT start jobs on my PC is risky. Chat_HAND runs only the jobs I all
 
 **Limit:** a private prototype that I use on one PC. One check in the full test suite still fails.
 
-<picture><img src="assets/badges/node-js.svg" height="22" alt="Node.js"></picture> <picture><img src="assets/badges/mcp.svg" height="22" alt="MCP"></picture> <picture><img src="assets/badges/windows-appcontainer.svg" height="22" alt="Windows AppContainer"></picture>
+<a href="https://nodejs.org/docs/latest/api/"><img src="assets/badges/node-js.svg" height="22" align="absmiddle" alt="Node.js documentation"></a> <a href="https://modelcontextprotocol.io/"><img src="assets/badges/mcp.svg" height="22" align="absmiddle" alt="MCP documentation"></a> <a href="https://learn.microsoft.com/en-us/windows/win32/secauthz/appcontainer-isolation"><img src="assets/badges/windows-appcontainer.svg" height="22" align="absmiddle" alt="Windows AppContainer documentation"></a>
 
-[Public case study](https://ratthabhumi.github.io/Portfolio/projects/chat-hand/) (the code stays private)
+[Read case study](https://ratthabhumi.github.io/Portfolio/projects/chat-hand/) (the code stays private)
+
+Inside: how a job is approved and contained.
+
+<details>
+<summary><picture><img src="assets/notes/details.svg" align="absmiddle" alt="Explore technical details"></picture></summary>
+<br>
+
+1. ChatGPT connects through an outbound tunnel, so my PC has no open port.
+2. I type my approval on the PC for that exact request, or use a limited grant I made earlier.
+3. If the sandbox can't be set up, nothing runs.
+
+Two gaps remain. Internet access is all or nothing for each project, and a secret inside an ordinary file can still be read.
+
+</details>
 
 ## More work
 
 [Bitlocker_Check](https://github.com/Ratthabhumi/Bitlocker_Check), a USB tool that encrypts drive C: and saves proof that it worked.<br>
 [-SEED](https://github.com/Ratthabhumi/-SEED), a browser survival game, still in development.
 
+Inside: a simulated Bitlocker_Check test run.
+
 <details>
-<summary><picture><img src="assets/notes/details.svg" align="middle" alt="View technical details"></picture>&nbsp; Bitlocker_Check simulated test run</summary>
+<summary><picture><img src="assets/notes/details.svg" align="absmiddle" alt="Explore technical details"></picture></summary>
 <br>
 
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/demos/bitlocker-check.webp"><img src="assets/demos/bitlocker-check.gif" width="100%" alt="Output of the Bitlocker_Check end-to-end simulation, five scenarios, 25 checks passed and 0 failed."></picture>
@@ -121,9 +149,9 @@ The Windows encryption command is simulated here, so no real drive is touched. A
 
 ## Tools
 
-**Backend:** <picture><img src="assets/badges/python.svg" height="22" align="middle" alt="Python"></picture> <picture><img src="assets/badges/fastapi.svg" height="22" align="middle" alt="FastAPI"></picture> <picture><img src="assets/badges/postgresql.svg" height="22" align="middle" alt="PostgreSQL"></picture><br>
-**Machine learning:** <picture><img src="assets/badges/pytorch.svg" height="22" align="middle" alt="PyTorch"></picture> <picture><img src="assets/badges/xgboost.svg" height="22" align="middle" alt="XGBoost"></picture><br>
-**Infrastructure:** <picture><img src="assets/badges/windows-server.svg" height="22" align="middle" alt="Windows Server"></picture> <picture><img src="assets/badges/powershell.svg" height="22" align="middle" alt="PowerShell"></picture> <picture><img src="assets/badges/docker-compose.svg" height="22" align="middle" alt="Docker Compose"></picture> <picture><img src="assets/badges/cisco-catalyst.svg" height="22" align="middle" alt="Cisco Catalyst"></picture>
+**Backend:** <a href="https://docs.python.org/3/"><img src="assets/badges/python.svg" height="22" align="absmiddle" alt="Python documentation"></a> <a href="https://fastapi.tiangolo.com/"><img src="assets/badges/fastapi.svg" height="22" align="absmiddle" alt="FastAPI documentation"></a> <a href="https://www.postgresql.org/docs/"><img src="assets/badges/postgresql.svg" height="22" align="absmiddle" alt="PostgreSQL documentation"></a><br>
+**Machine learning:** <a href="https://docs.pytorch.org/docs/stable/index.html"><img src="assets/badges/pytorch.svg" height="22" align="absmiddle" alt="PyTorch documentation"></a> <a href="https://xgboost.readthedocs.io/en/stable/"><img src="assets/badges/xgboost.svg" height="22" align="absmiddle" alt="XGBoost documentation"></a><br>
+**Infrastructure:** <a href="https://learn.microsoft.com/en-us/windows-server/"><img src="assets/badges/windows-server.svg" height="22" align="absmiddle" alt="Windows Server documentation"></a> <a href="https://learn.microsoft.com/en-us/powershell/"><img src="assets/badges/powershell.svg" height="22" align="absmiddle" alt="PowerShell documentation"></a> <a href="https://docs.docker.com/compose/"><img src="assets/badges/docker-compose.svg" height="22" align="absmiddle" alt="Docker Compose documentation"></a> <a href="https://www.cisco.com/site/us/en/products/networking/switches/index.html"><img src="assets/badges/cisco-catalyst.svg" height="22" align="absmiddle" alt="Cisco Catalyst switches"></a>
 
 ## Contact
 
