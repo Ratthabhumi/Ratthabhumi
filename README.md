@@ -8,7 +8,7 @@ I'm a final-year Computer Engineering student. In 2026 I worked on PC deployment
 
 **[Portfolio and case studies](https://ratthabhumi.github.io/Portfolio/)**, [LinkedIn](https://www.linkedin.com/in/ratthabhumi-peansukmanee/) or [Fastwork](https://fastwork.com/user/hiamew)
 
-## Selected work
+## <img src="assets/icons/folder-code.svg" alt="" width="22" align="center"> Selected work
 
 ### OCR_Center
 
@@ -24,7 +24,7 @@ I wanted text I could search and fix from Thai and English documents, without ev
 
 Character error rate (CER), lower is better: on 30 slide photos, OpenThai had 4.7% and Tesseract 50.1%. On 30 screenshots it was closer, 9.4% and 13.7%. I only skimmed the reference text, and real invoices aren't measured yet ([benchmark](https://github.com/Ratthabhumi/OCR_Center/blob/main/docs/benchmark.md)).
 
-Python, FastAPI, PostgreSQL
+<img src="assets/badges/python.svg" alt="Python" height="20"> <img src="assets/badges/fastapi.svg" alt="FastAPI" height="20"> <img src="assets/badges/postgresql.svg" alt="PostgreSQL" height="20">
 
 [Case study](https://ratthabhumi.github.io/Portfolio/projects/ocr-center/), [code](https://github.com/Ratthabhumi/OCR_Center) or [live demo](https://ocr-center-demo.onrender.com) (slow to start)
 
@@ -34,17 +34,20 @@ Python, FastAPI, PostgreSQL
 
 My cooperative education project. When a Windows PC has no network, its event logs are stuck on it. EIMS gets them out and shows what went wrong.
 
-<a href="https://ratthabhumi.github.io/Portfolio/projects/eims/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/eims-dark.webp"><img src="assets/eims-light.webp" width="100%" alt="The EIMS Log Analyzer page: 117 logs analysed, 61 critical errors, a daily trend and a chart of event types."></picture></a>
+<a href="https://ratthabhumi.github.io/Portfolio/projects/eims/"><img src="assets/eims.webp" width="100%" alt="The EIMS Log Analyzer page: 117 logs analysed, 61 critical errors, a daily trend and a chart of event types."></a>
 
 **How it works**
 
-1. A tool on a USB stick reads the PC's event logs. Nothing is installed.
-2. I plug the stick into another PC and import the report. Events already saved are skipped.
-3. EIMS explains the most severe events first. Each finding links back to its event.
+```mermaid
+flowchart LR
+  A["<b>Offline PC</b><br>A USB tool reads the logs.<br>Nothing is installed."] --> B["<b>Import</b><br>Another PC loads the report<br>and skips saved events."]
+  B --> C["<b>Explain</b><br>The most severe events<br>go first."]
+  C --> D["<b>Dashboard</b><br>Each finding links<br>back to its event."]
+```
 
 It's a finished prototype and never ran in production. The dashboard shows development data.
 
-FastAPI, PostgreSQL, Redis, Next.js
+<img src="assets/badges/fastapi.svg" alt="FastAPI" height="20"> <img src="assets/badges/postgresql.svg" alt="PostgreSQL" height="20"> <img src="assets/badges/redis.svg" alt="Redis" height="20"> <img src="assets/badges/next-js.svg" alt="Next.js" height="20">
 
 [Case study](https://ratthabhumi.github.io/Portfolio/projects/eims/) or [code](https://github.com/Ratthabhumi/EIMS)
 
@@ -62,7 +65,7 @@ Predicts the next hour of highway traffic and gives a range, not just one number
 
 The network's 90% range held the real count in 90.3% of 8,665 [test hours](https://github.com/Ratthabhumi/DeepTraffic#forecast-results), from October 2017 to September 2018. The week in the picture was a bad one, at 83%.
 
-PyTorch, XGBoost, scikit-learn
+<img src="assets/badges/pytorch.svg" alt="PyTorch" height="20"> <img src="assets/badges/xgboost.svg" alt="XGBoost" height="20"> <img src="assets/badges/scikit-learn.svg" alt="scikit-learn" height="20">
 
 [Case study](https://ratthabhumi.github.io/Portfolio/projects/deeptraffic/), [code](https://github.com/Ratthabhumi/DeepTraffic) or [live app](https://deeptraffic.vercel.app)
 
@@ -83,23 +86,28 @@ Lets ChatGPT start jobs on my PC, but only the ones I allow.
 
 A private prototype that I use on one PC. One check in the full test suite still fails. The code stays private, but the case study is public.
 
-Node.js, MCP, Windows AppContainer
+<img src="assets/badges/node-js.svg" alt="Node.js" height="20"> <img src="assets/badges/mcp.svg" alt="MCP" height="20"> <img src="assets/badges/windows-appcontainer.svg" alt="Windows AppContainer" height="20">
 
 [Public case study](https://ratthabhumi.github.io/Portfolio/projects/chat-hand/)
 
 <br clear="both">
 
-## More work
+## <img src="assets/icons/layers.svg" alt="" width="22" align="center"> More work
 
 [-SEED](https://github.com/Ratthabhumi/-SEED), a browser survival game that goes from stone tools to space. Still in development.<br>
 [Bitlocker_Check](https://github.com/Ratthabhumi/Bitlocker_Check), a USB tool that encrypts drive C: and saves proof that it worked.
 
-## Tools
+## <img src="assets/icons/wrench.svg" alt="" width="22" align="center"> Tools
 
-**Backend:** Python, FastAPI, PostgreSQL<br>
-**Machine learning:** PyTorch, XGBoost<br>
-**Infrastructure:** Windows Server, PowerShell, Docker Compose, Cisco Catalyst
+**Backend**<br>
+<img src="assets/badges/python.svg" alt="Python" height="20"> <img src="assets/badges/fastapi.svg" alt="FastAPI" height="20"> <img src="assets/badges/postgresql.svg" alt="PostgreSQL" height="20">
 
-## Contact
+**Machine learning**<br>
+<img src="assets/badges/pytorch.svg" alt="PyTorch" height="20"> <img src="assets/badges/xgboost.svg" alt="XGBoost" height="20">
+
+**Infrastructure**<br>
+<img src="assets/badges/windows-server.svg" alt="Windows Server" height="20"> <img src="assets/badges/powershell.svg" alt="PowerShell" height="20"> <img src="assets/badges/docker-compose.svg" alt="Docker Compose" height="20"> <img src="assets/badges/cisco-catalyst.svg" alt="Cisco Catalyst" height="20">
+
+## <img src="assets/icons/mail.svg" alt="" width="22" align="center"> Contact
 
 Hiring for infrastructure or automation? Message me on [LinkedIn](https://www.linkedin.com/in/ratthabhumi-peansukmanee/). For freelance work, use [Fastwork](https://fastwork.com/user/hiamew).
