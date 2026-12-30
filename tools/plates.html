@@ -14,6 +14,7 @@ body { width: 900px; font: var(--text); }
 .head { position: relative; background: var(--royal); color: #fff; overflow: hidden; }
 .head h1 { font: 800 72px/64px Archivo; text-transform: uppercase; letter-spacing: -.012em; word-spacing: .06em; position: relative; z-index: 1; }
 .head h1 span { display: block; white-space: nowrap; }
+.head mark { display: inline-block; margin-left: -.06em; padding: 0 .06em; background: var(--red); color: inherit; }
 .head p { position: relative; z-index: 1; }
 .head p b { font: 650 20px/24px Anuphan; }
 .head img { position: absolute; bottom: 0; }
@@ -22,5 +23,5 @@ body { width: 900px; font: var(--text); }
 .head.narrow { width: 400px; height: 456px; padding: 24px; } .narrow h1 { font-size: 66px; line-height: 58px; } .narrow p { position: absolute; left: 24px; bottom: 24px; width: 168px; } .narrow p b { display: block; margin-bottom: 4px; } .narrow img { height: 200px; right: 0; }
 </style>
 <body>
-<section class="head wide" id="header"><h1><span>I build systems.</span><span>I prove</span><span>they work.</span></h1><p><b>Ratthabhumi Peansukmanee</b><br>Computer Engineering, KMITL, Bangkok</p><img data-src="portrait" alt=""></section>
-<section class="head narrow" id="header-small"><h1><span>I build</span><span>systems.</span><span>I prove</span><span>they work.</span></h1><p><b>Ratthabhumi Peansukmanee</b>Computer Engineering, KMITL</p><img data-src="portrait" alt=""></section>
+<section class="head wide" id="header"><h1><span>I build systems.</span><span><mark>I prove</mark></span><span>they work.</span></h1><p><b>Ratthabhumi Peansukmanee</b><br>Computer Engineering, KMITL, Bangkok</p><img data-src="portrait" alt=""></section>
+<section class="head narrow" id="header-small"><h1><span>I build</span><span>systems.</span><span><mark>I prove</mark></span><span>they work.</span></h1><p><b>Ratthabhumi Peansukmanee</b>Computer Engineering, KMITL</p><img data-src="portrait" alt=""></section>

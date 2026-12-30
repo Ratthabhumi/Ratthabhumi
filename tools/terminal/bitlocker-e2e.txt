@@ -1,0 +1,85 @@
+
+========================================================
+ RUNNING BITLOCKER-C-AUDIT E2E SIMULATION TESTS
+========================================================
+
+--- Scenario 1: Fresh Unencrypted Machine ---
+  [PASS] Step 1: Detected 0 protectors on unencrypted C:
+  [PASS] Step 2: Recovery Password added and parsed
+  [PASS] Step 3: BitLocker C: turned on successfully
+  [PASS] Step 4: Final verification reached COMPLETE
+
+Evidence successfully verified and written to: /tmp/E2E_Test1_9d6f07f16c284b7589b8740e5a526a6a.txt (1589 bytes)
+  [PASS] Evidence written with COMPLETE
+  [PASS] Scenario 1: Transcript contains -protectors -add
+  [PASS] Scenario 1: Transcript contains recovery password
+  [PASS] Scenario 1: Transcript contains manage-bde -on C:
+
+--- Scenario 2: Encryption in Progress (47%) ---
+  [PASS] Scenario 2: Correctly recognized existing Recovery Key
+  [PASS] Scenario 2: Correctly recognized Encryption in Progress (47%)
+  [PASS] Scenario 2: manage-bde -on C: was NOT called
+
+--- Scenario 3: Windows Requests Hardware Test / Restart ---
+  [PASS] Scenario 3: Successfully intercepted Hardware Test / Restart request
+  [PASS] Scenario 3: Result is INCOMPLETE (Awaiting Operator Restart)
+
+========================================================
+ACTION REQUIRED
+
+Windows requires a restart to perform the BitLocker
+hardware test before encryption can continue.
+
+Evidence has been saved successfully.
+
+Please save any other work before continuing.
+
+Press ENTER to restart now.
+Press Q to exit without restarting.
+
+========================================================
+
+  [PASS] Scenario 3A: ENTER confirmation returns RESTART
+[TEST MODE] System restart was requested (bypassed for test).
+  [PASS] Scenario 3A: Restart invocation performed zero additional BitLocker calls
+
+========================================================
+ACTION REQUIRED
+
+Windows requires a restart to perform the BitLocker
+hardware test before encryption can continue.
+
+Evidence has been saved successfully.
+
+Please save any other work before continuing.
+
+Press ENTER to restart now.
+Press Q to exit without restarting.
+
+========================================================
+
+  [PASS] Scenario 3B: 'Q' choice returns EXIT without restart
+  [PASS] Scenario 3B: 'Q' choice performed zero rollback / manage-bde -off C:
+
+--- Scenario 4: Second Run After Operator Restart ---
+  [PASS] Scenario 4: Key detected from previous run
+  [PASS] Scenario 4: Encryption running post-restart
+  [PASS] Scenario 4: Did not rerun manage-bde -on C:
+
+Evidence successfully verified and written to: /tmp/E2E_Test4_0df1bb04c22943a4b8cd7a077eb92460.txt (1015 bytes)
+
+Evidence successfully verified and appended to: /tmp/E2E_Test4_0df1bb04c22943a4b8cd7a077eb92460.txt (2017 bytes)
+  [PASS] Scenario 4: Evidence TXT contains NEW AUDIT RUN divider on rerun append
+  [PASS] Scenario 4: Evidence TXT does NOT fabricate -protectors -add on rerun
+  [PASS] Scenario 4: Evidence TXT does NOT fabricate manage-bde -on C: on rerun
+  [PASS] Scenario 4: Evidence TXT includes actual -status C:
+
+--- Scenario 5: Old TXT says ครบ, actual C: is 47% ---
+  [PASS] Scenario 5: Did NOT trust old TXT; evaluated live 47% as INCOMPLETE
+
+========================================================
+ E2E TEST RESULTS SUMMARY
+ Total Passed: 25
+ Total Failed: 0
+========================================================
+
