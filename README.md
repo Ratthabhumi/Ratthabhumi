@@ -34,15 +34,15 @@ Character error rate (CER), lower is better: on 30 slide photos, OpenThai had 4.
 
 My cooperative education project. When a Windows PC has no network, its event logs are stuck on it. EIMS gets them out and shows what went wrong.
 
-<a href="https://ratthabhumi.github.io/Portfolio/projects/eims/"><img src="assets/eims.webp" width="100%" alt="The EIMS Log Analyzer page: 117 logs analysed, 61 critical errors, a daily trend and a chart of event types."></a>
+<a href="https://ratthabhumi.github.io/Portfolio/projects/eims/"><img src="assets/eims.webp" width="100%" alt="The EIMS Log Analyzer page: 117 logs analysed, 61 critical errors, a daily trend, a chart of event types and the analysis history."></a>
 
 **How it works**
 
 ```mermaid
 flowchart LR
-  A["<b>Offline PC</b><br>A USB tool reads the logs.<br>Nothing is installed."] --> B["<b>Import</b><br>Another PC loads the report<br>and skips saved events."]
-  B --> C["<b>Explain</b><br>The most severe events<br>go first."]
-  C --> D["<b>Dashboard</b><br>Each finding links<br>back to its event."]
+  A["<b>Collect</b><br>A USB tool reads<br>the PC's logs"] --> B["<b>Import</b><br>Another PC loads<br>only new events"] --> C["<b>Explain</b><br>Worst events first,<br>linked to the log"]
+  classDef step fill:#1f3fe0,stroke:#1f3fe0,color:#fff
+  class A,B,C step
 ```
 
 It's a finished prototype and never ran in production. The dashboard shows development data.
