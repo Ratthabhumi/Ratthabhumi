@@ -8,13 +8,15 @@ I'm a final-year Computer Engineering student. In 2026 I worked on PC deployment
 
 **[Portfolio and case studies](https://ratthabhumi.github.io/Portfolio/)**, [LinkedIn](https://www.linkedin.com/in/ratthabhumi-peansukmanee/) or [Fastwork](https://fastwork.com/user/hiamew)
 
-## <img src="assets/icons/folder-code.svg" alt="" width="22" align="top"> Selected work
+## <img src="assets/icons/folder-code.svg" alt="" height="16"> Selected work
 
 ### OCR_Center
 
-<a href="https://ratthabhumi.github.io/Portfolio/projects/ocr-center/"><picture><source media="(max-width: 1199px)" srcset="assets/ocr-center.webp"><source srcset="assets/ocr-center.webp 2x"><img align="right" src="assets/ocr-center.webp" alt="Part of a scanned Thai and English invoice. Each line OCR_Center read has a box, and the line with the lowest confidence, 93.2, is red."></picture></a>
-
 I wanted text I could search and fix from Thai and English documents, without ever losing the original.
+
+<a href="https://ratthabhumi.github.io/Portfolio/projects/ocr-center/"><img src="assets/ocr-center.webp" width="100%" alt="The OCR_Center review screen. A noisy Thai and English invoice is on the left and the text it read is on the right, with a score for each line and a warning to check two numbers."></a>
+
+The public demo reading a synthetic invoice. OpenThai missed two numbers, so a second engine filled them in and the page asks me to check them.
 
 **How it works**
 
@@ -28,8 +30,6 @@ Character error rate (CER), lower is better: on 30 slide photos, OpenThai had 4.
 
 [Case study](https://ratthabhumi.github.io/Portfolio/projects/ocr-center/), [code](https://github.com/Ratthabhumi/OCR_Center) or [live demo](https://ocr-center-demo.onrender.com) (slow to start)
 
-<br clear="both">
-
 ### EIMS
 
 My cooperative education project. When a Windows PC has no network, its event logs are stuck on it. EIMS gets them out and shows what went wrong.
@@ -38,12 +38,7 @@ My cooperative education project. When a Windows PC has no network, its event lo
 
 **How it works**
 
-```mermaid
-flowchart LR
-  A["<b>Collect</b><br>A USB tool reads the PC's logs"] --> B["<b>Import</b><br>Another PC loads only new events"] --> C["<b>Explain</b><br>Worst events first, linked to the log"]
-  classDef step fill:#1f3fe0,stroke:#1f3fe0,color:#fff
-  class A,B,C step
-```
+<picture><source media="(max-width: 700px)" srcset="assets/eims-flow-small.svg"><img src="assets/eims-flow.svg" width="100%" alt="On the offline PC, a USB auditor reads event logs and saves a JSON report on the USB drive. On the EIMS server, the import API finds or adds the asset, a SHA-256 key skips events already saved, and PostgreSQL stores the rest. The analyzer takes at most 10 new events, worst first, and saves findings. The dashboard shows each finding with its event."></picture>
 
 It's a finished prototype and never ran in production. The dashboard shows development data.
 
@@ -53,7 +48,7 @@ It's a finished prototype and never ran in production. The dashboard shows devel
 
 ### DeepTraffic
 
-<a href="https://ratthabhumi.github.io/Portfolio/projects/deeptraffic/"><picture><source media="(max-width: 1199px)" srcset="assets/deeptraffic.webp"><source srcset="assets/deeptraffic.webp 2x"><img align="right" src="assets/deeptraffic.webp" alt="One week of hourly traffic drawn over its forecast range. 138 of 167 hours are inside the range and the 29 misses are red."></picture></a>
+<a href="https://ratthabhumi.github.io/Portfolio/projects/deeptraffic/"><picture><source media="(max-width: 1199px)" srcset="assets/deeptraffic.svg"><source srcset="assets/deeptraffic.svg 2x"><img align="right" src="assets/deeptraffic.svg" alt="Hourly vehicle counts on I-94 westbound from 25 to 31 December 2017, over the 90% forecast range. 29 of 167 hours fall outside the range and are marked red."></picture></a>
 
 Predicts the next hour of highway traffic and gives a range, not just one number. I compared a neural network with XGBoost, and XGBoost won by a little.
 
@@ -73,7 +68,7 @@ The network's 90% range held the real count in 90.3% of 8,665 [test hours](https
 
 ### Chat_HAND
 
-<a href="https://ratthabhumi.github.io/Portfolio/projects/chat-hand/"><picture><source media="(max-width: 1199px)" srcset="assets/chat-hand.webp"><source srcset="assets/chat-hand.webp 2x"><img align="right" src="assets/chat-hand.webp" alt="ChatGPT asks for one job, I approve it on the PC, and only then it runs in a sandbox that can write to one folder."></picture></a>
+<a href="https://ratthabhumi.github.io/Portfolio/projects/chat-hand/"><picture><source media="(max-width: 1199px)" srcset="assets/chat-hand.svg"><source srcset="assets/chat-hand.svg 2x"><img align="right" src="assets/chat-hand.svg" alt="ChatGPT sends a job to the control plane on my PC. The job needs my approval, typed there or given earlier as a grant. It then runs in a sandbox that reaches one project, the control plane checks what changed, and the result goes back to ChatGPT. Every step is kept in an audit log."></picture></a>
 
 Lets ChatGPT start jobs on my PC, but only the ones I allow.
 
@@ -92,12 +87,12 @@ A private prototype that I use on one PC. One check in the full test suite still
 
 <br clear="both">
 
-## <img src="assets/icons/layers.svg" alt="" width="22" align="top"> More work
+## <img src="assets/icons/layers.svg" alt="" height="16"> More work
 
 [-SEED](https://github.com/Ratthabhumi/-SEED), a browser survival game that goes from stone tools to space. Still in development.<br>
 [Bitlocker_Check](https://github.com/Ratthabhumi/Bitlocker_Check), a USB tool that encrypts drive C: and saves proof that it worked.
 
-## <img src="assets/icons/wrench.svg" alt="" width="22" align="top"> Tools
+## <img src="assets/icons/wrench.svg" alt="" height="16"> Tools
 
 **Backend**<br>
 <img src="assets/badges/python.svg" alt="Python" height="20"> <img src="assets/badges/fastapi.svg" alt="FastAPI" height="20"> <img src="assets/badges/postgresql.svg" alt="PostgreSQL" height="20">
@@ -108,6 +103,6 @@ A private prototype that I use on one PC. One check in the full test suite still
 **Infrastructure**<br>
 <img src="assets/badges/windows-server.svg" alt="Windows Server" height="20"> <img src="assets/badges/powershell.svg" alt="PowerShell" height="20"> <img src="assets/badges/docker-compose.svg" alt="Docker Compose" height="20"> <img src="assets/badges/cisco-catalyst.svg" alt="Cisco Catalyst" height="20">
 
-## <img src="assets/icons/mail.svg" alt="" width="22" align="top"> Contact
+## <img src="assets/icons/mail.svg" alt="" height="16"> Contact
 
 Hiring for infrastructure or automation? Message me on [LinkedIn](https://www.linkedin.com/in/ratthabhumi-peansukmanee/). For freelance work, use [Fastwork](https://fastwork.com/user/hiamew).
