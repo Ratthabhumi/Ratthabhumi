@@ -30,6 +30,8 @@ It is in development, with no public release. [Architecture](https://github.com/
 **[Chat_HAND](https://ratthabhumi.github.io/Portfolio/projects/chat-hand/)** lets ChatGPT start coding agents on my PC, but only inside a sandbox and only with my approval.<br>
 It is a private prototype for one PC, so the source is closed. [Public case study](https://ratthabhumi.github.io/Portfolio/projects/chat-hand/)
 
+**Also:** [EIMS](https://github.com/Ratthabhumi/EIMS), my cooperative education project, collects Windows event logs from a PC with no network and links each finding to its event. It is a finished academic prototype. [Case study](https://ratthabhumi.github.io/Portfolio/projects/eims/)
+
 ## Tools I have used in this work
 
 **Backend and data:** Python, FastAPI, PostgreSQL, Redis<br>
