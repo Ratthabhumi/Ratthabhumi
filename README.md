@@ -20,7 +20,7 @@ I wanted text I could search and fix from Thai and English documents, without ev
 2. OCR reads each line and scores how sure it is.
 3. I fix mistakes next to the original. The first reading is kept.
 
-On 30 photos of slides, OpenThai got 4.7% of the characters wrong. Tesseract got 50.1%. I haven't [measured real invoices](https://github.com/Ratthabhumi/OCR_Center/blob/main/docs/benchmark.md) yet.
+Character error rate (CER), lower is better: on 30 slide photos, OpenThai had 4.7% and Tesseract 50.1%. On 30 screenshots it was closer, 9.4% and 13.7%. I only skimmed the reference text, and real invoices aren't measured yet ([benchmark](https://github.com/Ratthabhumi/OCR_Center/blob/main/docs/benchmark.md)).
 
 Python, FastAPI, PostgreSQL
 
@@ -32,7 +32,7 @@ Python, FastAPI, PostgreSQL
 
 My cooperative education project. When a Windows PC has no network, its event logs are stuck on it. EIMS gets them out and shows what went wrong.
 
-<a href="https://ratthabhumi.github.io/Portfolio/projects/eims/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/eims-dark.webp"><img src="assets/eims-light.webp" width="100%" alt="The EIMS Log Analyzer page: 117 logs analysed, 61 critical errors, a daily trend, a chart of event types and the analysis history."></picture></a>
+<a href="https://ratthabhumi.github.io/Portfolio/projects/eims/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/eims-dark.webp"><img src="assets/eims-light.webp" width="100%" alt="The EIMS Log Analyzer page: 117 logs analysed, 61 critical errors, a daily trend and a chart of event types."></picture></a>
 
 **How it works**
 
@@ -58,7 +58,7 @@ Predicts the next hour of highway traffic and gives a range, not just one number
 2. Use a later year to set how wide the range should be.
 3. Test once on a year the models never saw.
 
-The 90% range held 90.3% of the time over [a full test year](https://github.com/Ratthabhumi/DeepTraffic#forecast-results). The week in the picture was a bad one, at 83%.
+The network's 90% range held the real count in 90.3% of 8,665 [test hours](https://github.com/Ratthabhumi/DeepTraffic#forecast-results), from October 2017 to September 2018. The week in the picture was a bad one, at 83%.
 
 PyTorch, XGBoost, scikit-learn
 
@@ -79,11 +79,11 @@ Lets ChatGPT start jobs on my PC, but only the ones I allow.
 3. The job runs in a sandbox that reaches only that project.
 4. The result goes back to the chat, and a log keeps the record.
 
-I use it myself, on one PC. The code is private, and one check in the full test suite still fails.
+A private prototype that I use on one PC. One check in the full test suite still fails. The code stays private, but the case study is public.
 
 Node.js, MCP, Windows AppContainer
 
-[Case study](https://ratthabhumi.github.io/Portfolio/projects/chat-hand/)
+[Public case study](https://ratthabhumi.github.io/Portfolio/projects/chat-hand/)
 
 <br clear="both">
 
@@ -94,6 +94,6 @@ Node.js, MCP, Windows AppContainer
 
 ## Tools
 
-**Backend and data:** Python, FastAPI, PostgreSQL, Redis<br>
-**Machine learning:** PyTorch, XGBoost, scikit-learn, Tesseract<br>
-**Infrastructure:** Docker Compose, Windows Server, PowerShell, Cisco Catalyst
+**Backend:** Python, FastAPI, PostgreSQL<br>
+**Machine learning:** PyTorch, XGBoost<br>
+**Infrastructure:** Windows Server, PowerShell, Docker Compose, Cisco Catalyst
