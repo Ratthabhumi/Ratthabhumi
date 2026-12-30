@@ -18,7 +18,7 @@ from matplotlib import font_manager as fm
 from matplotlib.patches import Rectangle
 
 site, out = map(Path, sys.argv[1:3])
-ROYAL, INK, PANEL, BACK, SOFT = "#2447e8", "#dce3ff", "#111d36", "#080d16", "#9eacc5"
+ROYAL, INK, PANEL, BACK, SOFT = "#3f5fff", "#e4eaff", "#14235a", "#0b1538", "#9db0ea"
 plt.rcParams.update({"svg.hashsalt": "readme", "svg.fonttype": "path"})
 
 
