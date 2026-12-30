@@ -12,7 +12,7 @@ I graduate in March to April 2027 and I'm looking for an infrastructure and auto
 
 - **Keep the evidence.** The original file, the raw event and the first result stay unchanged, so a mistake can be traced.
 - **Report the weak spots.** Each project lists what is built, what is tested, and what I have not checked yet.
-- **Authority stays with a person.** I use AI coding tools, and the commit history shows where. I set the requirements and the architecture, and I decide when the evidence is good enough to accept the work.
+- **Authority stays with a person.** I use AI coding tools. I set the requirements and the architecture, and I decide when the evidence is good enough to accept the work.
 
 ## Selected work
 
