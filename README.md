@@ -14,7 +14,7 @@ In each picture, red marks the point where the work gets checked.
 
 Turns Thai and English documents into text you can correct and search, and never changes the original file.
 
-<a href="https://ratthabhumi.github.io/Portfolio/projects/ocr-center/"><picture><source media="(max-width: 1199px)" srcset="assets/ocr-center.webp"><source srcset="assets/ocr-center.webp 2x"><img align="right" vspace="6" src="assets/ocr-center.webp" alt="Part of a scanned Thai and English invoice. Each line OCR_Center read has a box, and the line with the lowest confidence, 93.2, is red."></picture></a>
+<a href="https://ratthabhumi.github.io/Portfolio/projects/ocr-center/"><picture><source media="(max-width: 1199px)" srcset="assets/ocr-center.webp"><source srcset="assets/ocr-center.webp 2x"><img align="right" src="assets/ocr-center.webp" alt="Part of a scanned Thai and English invoice. Each line OCR_Center read has a box, and the line with the lowest confidence, 93.2, is red."></picture></a>
 
 **My part:** the scope, the architecture and the acceptance tests.
 
@@ -30,7 +30,7 @@ Turns Thai and English documents into text you can correct and search, and never
 
 Forecasts the next hour of highway traffic, and says how wrong the forecast might be.
 
-<a href="https://ratthabhumi.github.io/Portfolio/projects/deeptraffic/"><picture><source media="(max-width: 1199px)" srcset="assets/deeptraffic.webp"><source srcset="assets/deeptraffic.webp 2x"><img align="right" vspace="6" src="assets/deeptraffic.webp" alt="One week of hourly traffic drawn over its forecast range. 138 of 167 hours are inside the range and the 29 misses are red."></picture></a>
+<a href="https://ratthabhumi.github.io/Portfolio/projects/deeptraffic/"><picture><source media="(max-width: 1199px)" srcset="assets/deeptraffic.webp"><source srcset="assets/deeptraffic.webp 2x"><img align="right" src="assets/deeptraffic.webp" alt="One week of hourly traffic drawn over its forecast range. 138 of 167 hours are inside the range and the 29 misses are red."></picture></a>
 
 **My part:** the data audit, the time split and a test year that is scored only once.
 
@@ -46,7 +46,7 @@ Forecasts the next hour of highway traffic, and says how wrong the forecast migh
 
 Collects Windows event logs from a PC with no network, and links every finding to its event.
 
-<a href="https://ratthabhumi.github.io/Portfolio/projects/eims/"><picture><source media="(max-width: 1199px)" srcset="assets/eims.webp"><source srcset="assets/eims.webp 2x"><img align="right" vspace="6" src="assets/eims.webp" alt="The same report of 18 Windows events imported twice. The first import stores 18 new events and the second stores 0."></picture></a>
+<a href="https://ratthabhumi.github.io/Portfolio/projects/eims/"><picture><source media="(max-width: 1199px)" srcset="assets/eims.webp"><source srcset="assets/eims.webp 2x"><img align="right" src="assets/eims.webp" alt="The same report of 18 Windows events imported twice. The first import stores 18 new events and the second stores 0."></picture></a>
 
 **My part:** the whole prototype, as my cooperative education project.
 
@@ -62,7 +62,7 @@ Collects Windows event logs from a PC with no network, and links every finding t
 
 Lets ChatGPT start jobs on my PC, but only inside a sandbox and only with my approval.
 
-<a href="https://ratthabhumi.github.io/Portfolio/projects/chat-hand/"><picture><source media="(max-width: 1199px)" srcset="assets/chat-hand.webp"><source srcset="assets/chat-hand.webp 2x"><img align="right" vspace="6" src="assets/chat-hand.webp" alt="ChatGPT asks for one job, I approve it on the PC, and only then it runs in a sandbox that can write to one folder."></picture></a>
+<a href="https://ratthabhumi.github.io/Portfolio/projects/chat-hand/"><picture><source media="(max-width: 1199px)" srcset="assets/chat-hand.webp"><source srcset="assets/chat-hand.webp 2x"><img align="right" src="assets/chat-hand.webp" alt="ChatGPT asks for one job, I approve it on the PC, and only then it runs in a sandbox that can write to one folder."></picture></a>
 
 **My part:** the security rules, the approval model and each milestone.
 
