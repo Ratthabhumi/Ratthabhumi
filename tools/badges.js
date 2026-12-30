@@ -25,8 +25,14 @@ for (const [name, logo] of Object.entries(badges)) {
   }
   fs.writeFileSync(path.join(root, 'badges', file(name)), makeBadge(badge));
 }
+// Lucide draws inside a 24px box with empty space around the shape, and GitHub sits a picture on the text baseline.
+// So cut the box to the shape and show it 16px high, about the height of a capital letter in an h2:
+// the icon then spans baseline to cap height. folder-code is drawn half a unit high, so its box moves with it.
 // One blue that reads on both GitHub themes.
-for (const icon of ['folder-code', 'layers', 'wrench', 'mail']) {
-  const svg = fs.readFileSync(require.resolve(`lucide-static/icons/${icon}.svg`), 'utf8');
-  fs.writeFileSync(path.join(root, 'icons', `${icon}.svg`), svg.replace('currentColor', '#4f74ff'));
+const icons = { 'folder-code': '1 0.5 22 22', layers: '1 1 22 22', wrench: '1 1 22 22', mail: '1 1 22 22' };
+for (const [icon, box] of Object.entries(icons)) {
+  const svg = fs.readFileSync(require.resolve(`lucide-static/icons/${icon}.svg`), 'utf8')
+    .replace('width="24"', 'width="16"').replace('height="24"', 'height="16"').replace('0 0 24 24', box)
+    .replace('currentColor', '#4f74ff').replace('stroke-width="2"', 'stroke-width="2.25"');
+  fs.writeFileSync(path.join(root, 'icons', `${icon}.svg`), svg);
 }
