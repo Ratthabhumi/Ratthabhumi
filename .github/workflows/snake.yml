@@ -28,6 +28,12 @@ jobs:
             dist/snake.svg?color_snake=#d92d1a&color_dots=#e6ebfa,#b9c7fb,#7f98f6,#2447e8,#10182b
             dist/snake-dark.svg?color_snake=#5cd69a&color_dots=#10182b,#24357a,#2447e8,#7f98f6,#dce3ff
 
+      # Cut the empty space and the progress bar around the graph.
+      - name: Trim the pictures
+        run: |
+          sudo chown -R "$USER" dist
+          sed -i -E 's/viewBox="-16 -32 ([0-9]+) 192" width="[0-9]+" height="192"/viewBox="-16 -18 \1 134" width="\1" height="134"/' dist/*.svg
+
       # The pictures live on their own branch, so main keeps only real changes.
       - name: Save to the output branch
         run: |
