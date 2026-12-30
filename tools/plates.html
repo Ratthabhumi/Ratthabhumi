@@ -1,7 +1,7 @@
 <!doctype html>
 <meta charset="utf-8">
 <!-- Header and evidence plates for the profile README. tools/render.js fills window.DATA and takes the pictures.
-     Rules: colours come from the Portfolio site. Space moves in steps of 8px. Four type sizes. One red mark per plate, at the point of checking. -->
+     Rules: colours come from the Portfolio site. Space moves in steps of 8px. Four type sizes. Red only where something needs a look. -->
 <style>
 :root {
   --royal: #1f3fe0; --ink: #0a1230; --mist: #e8edfb; --sky: #c6d3ff; --red: #d92d1a;
@@ -37,12 +37,8 @@ body { width: 900px; font: var(--text); }
 .gate .stop { background: var(--red); }
 .gate span { color: var(--soft); } .gate .stop span { color: #fff; }
 
-.twice { display: grid; gap: 12px; align-content: center; }
-.twice p { display: flex; justify-content: space-between; align-items: center; font: var(--strong); margin-bottom: 6px; }
-.twice b { font: var(--mid); padding: 0 6px; margin-right: -6px; }
-.twice b.stop { background: var(--red); margin-right: 0; }
-.twice .cells { display: grid; grid-template-columns: repeat(18, 1fr); gap: 4px; }
-.twice i { height: 28px; background: #fff; } .twice .dup i { background: none; border: 1.5px solid #8fa2f6; }
+.shot { margin-inline: -24px; overflow: hidden; background: #fcfbf7; }
+.shot img { display: block; width: 886px; margin: -230px 0 0 -28px; }
 
 /* Header, one shape for desktop and one for phones. */
 .head { position: relative; background: var(--royal); color: #fff; overflow: hidden; }
@@ -62,7 +58,7 @@ body { width: 900px; font: var(--text); }
 <section class="plate mist ocr" id="ocr-center"><h2>12 lines read. Check the red one first.</h2><div class="page"><div id="scan"><img data-src="scan" alt=""></div></div><p class="source">Lowest confidence, by Tesseract. Synthetic file.</p></section>
 <section class="plate sky" id="deeptraffic"><h2 id="week-title"></h2><div class="week"><svg id="week"></svg></div><p class="source">Vehicles per hour on I-94, last week of 2017</p></section>
 <section class="plate ink" id="chat-hand"><h2>It can ask. Only I can approve.</h2><div class="gate"><div><b>Ask</b><span>ChatGPT names one job</span></div><div class="stop"><b>Approve</b><span>I decide, on the PC</span></div><div><b>Run</b><span>Sandbox, one folder</span></div></div><p class="source">Every step goes into a hash-chained audit log</p></section>
-<section class="plate royal" id="eims"><h2>Import the same file twice. Nothing doubles.</h2><div class="twice"><div><p>First import <b>18 new</b></p><div class="cells"></div></div><div><p>Same file again <b class="stop">0 new</b></p><div class="cells dup"></div></div></div><p class="source">Synthetic report of 18 Windows events</p></section>
+<section class="plate royal" id="eims"><h2>Each finding has its event</h2><div class="shot"><img data-src="events" alt=""></div><p class="source">EIMS dashboard with a synthetic report</p></section>
 <script>
 window.draw = ({ ocr, week }) => {
   const least = ocr.lines.reduce((m, l, i, a) => (l.score < a[m].score ? i : m), 0);
@@ -71,7 +67,6 @@ window.draw = ({ ocr, week }) => {
     [e.style.left, e.style.top, e.style.width, e.style.height] = l.box.map((v) => v + '%');
     scan.append(e);
   });
-  document.querySelectorAll('.cells').forEach((c) => { c.innerHTML = '<i></i>'.repeat(18); });
 
   document.getElementById('week-title').textContent = `${week.inside} of ${week.scored} hours in range. The ${week.scored - week.inside} misses are red.`;
   const el = document.getElementById('week'), { width: W, height: h } = el.getBoundingClientRect(), H = h - 28, start = Date.parse(week.hours[0][0] + ':00Z');

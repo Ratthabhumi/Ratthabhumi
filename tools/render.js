@@ -20,7 +20,7 @@ const anuphan = (s) => uri(`node_modules/@fontsource-variable/anuphan/files/anup
     await Promise.all(['800 30px Archivo', '450 15px Anuphan', '650 15px Anuphan'].map((f) => document.fonts.load(f)));
     window.draw(data);
   }, {
-    img: { portrait: uri('src/assets/people/portrait.png', 'image/png'), scan: uri('src/assets/projects/ocr-center/invoice-scan.png', 'image/png') },
+    img: { portrait: uri('src/assets/people/portrait.png', 'image/png'), scan: uri('src/assets/projects/ocr-center/invoice-scan.png', 'image/png'), events: uri('src/assets/projects/eims/evidence.png', 'image/png') },
     data: { ocr: JSON.parse(read('src/data/ocr-scan.json')), week: JSON.parse(read('src/data/deeptraffic-week.json')) },
   });
   for (const id of ['header', 'header-small', 'ocr-center', 'deeptraffic', 'chat-hand', 'eims']) await page.locator('#' + id).screenshot({ path: `${out}/${id}.png` });

@@ -2,25 +2,21 @@
 
 **Backend systems, document processing, and infrastructure.**
 
-I am a final-year Computer Engineering student. In 2026 I worked on PC deployment, server preparation and network setup at Kanematsu Electronics (Thailand). I graduate in March to April 2027 and am looking for an infrastructure and automation role.
+I'm a final-year Computer Engineering student. In 2026 I set up PCs, servers and networks at Kanematsu Electronics (Thailand). I graduate in March or April 2027 and I'm looking for an infrastructure and automation role.
 
 **[Portfolio and case studies](https://ratthabhumi.github.io/Portfolio/)**, [LinkedIn](https://www.linkedin.com/in/ratthabhumi-peansukmanee/) or [Fastwork](https://fastwork.com/user/hiamew)
 
 ## Selected work
 
-In each picture, red marks the point where the work gets checked.
-
 ### OCR_Center
-
-Turns Thai and English documents into text you can correct and search, and never changes the original file.
 
 <a href="https://ratthabhumi.github.io/Portfolio/projects/ocr-center/"><picture><source media="(max-width: 1199px)" srcset="assets/ocr-center.webp"><source srcset="assets/ocr-center.webp 2x"><img align="right" src="assets/ocr-center.webp" alt="Part of a scanned Thai and English invoice. Each line OCR_Center read has a box, and the line with the lowest confidence, 93.2, is red."></picture></a>
 
-**My part:** the scope, the architecture and the acceptance tests.
+I wanted text I could search and fix from Thai and English documents, without ever losing the original. So the source file always stays next to the result.
 
-**How it works:** one FastAPI and PostgreSQL pipeline serves a web UI, a REST API and MCP tools. It reads with OpenThai OCR or Tesseract.
+On 30 photos of slides, OpenThai got 4.7% of the characters wrong. Tesseract got 50.1%. I haven't [measured real invoices](https://github.com/Ratthabhumi/OCR_Center/blob/main/docs/benchmark.md) yet.
 
-**Evidence:** on 30 photographed slides, OpenThai read 4.7% of characters wrong and Tesseract 50.1%. Real invoices are [not measured yet](https://github.com/Ratthabhumi/OCR_Center/blob/main/docs/benchmark.md).
+Python, FastAPI, PostgreSQL
 
 [Case study](https://ratthabhumi.github.io/Portfolio/projects/ocr-center/), [code](https://github.com/Ratthabhumi/OCR_Center) or [live demo](https://ocr-center-demo.onrender.com) (slow to start)
 
@@ -28,15 +24,13 @@ Turns Thai and English documents into text you can correct and search, and never
 
 ### EIMS
 
-Collects Windows event logs from a PC with no network, and links every finding to its event.
+<a href="https://ratthabhumi.github.io/Portfolio/projects/eims/"><picture><source media="(max-width: 1199px)" srcset="assets/eims.webp"><source srcset="assets/eims.webp 2x"><img align="right" src="assets/eims.webp" alt="The EIMS dashboard listing Windows events by event ID, provider and severity. Each row is one finding."></picture></a>
 
-<a href="https://ratthabhumi.github.io/Portfolio/projects/eims/"><picture><source media="(max-width: 1199px)" srcset="assets/eims.webp"><source srcset="assets/eims.webp 2x"><img align="right" src="assets/eims.webp" alt="The same report of 18 Windows events imported twice. The first import stores 18 new events and the second stores 0."></picture></a>
+My cooperative education project. When a Windows PC has no network, its event logs are stuck on it. EIMS collects them with a USB stick and shows what went wrong, with a link back to each event.
 
-**My part:** the whole prototype, as my cooperative education project.
+It's a finished prototype and never ran in production. The data in the picture is synthetic.
 
-**How it works:** a USB auditor gathers the logs offline. A FastAPI, PostgreSQL and Redis platform imports, deduplicates and explains them.
-
-**Evidence:** 37 import tests pass, with a mocked database and analyzer. It is a finished academic prototype and never ran in production.
+FastAPI, PostgreSQL, Redis, Next.js
 
 [Case study](https://ratthabhumi.github.io/Portfolio/projects/eims/) or [code](https://github.com/Ratthabhumi/EIMS)
 
@@ -44,15 +38,13 @@ Collects Windows event logs from a PC with no network, and links every finding t
 
 ### DeepTraffic
 
-Forecasts the next hour of highway traffic, and says how wrong the forecast might be.
-
 <a href="https://ratthabhumi.github.io/Portfolio/projects/deeptraffic/"><picture><source media="(max-width: 1199px)" srcset="assets/deeptraffic.webp"><source srcset="assets/deeptraffic.webp 2x"><img align="right" src="assets/deeptraffic.webp" alt="One week of hourly traffic drawn over its forecast range. 138 of 167 hours are inside the range and the 29 misses are red."></picture></a>
 
-**My part:** the data audit, the time split and a test year that is scored only once.
+Predicts the next hour of highway traffic and gives a range, not just one number. I compared a neural network with XGBoost, and XGBoost won by a little.
 
-**How it works:** I compared a PyTorch network with XGBoost and two simple baselines. XGBoost won by a little.
+The 90% range held 90.3% of the time over [a full test year](https://github.com/Ratthabhumi/DeepTraffic#forecast-results). The week in the picture was a bad one, at 83%.
 
-**Evidence:** the 90% range held 90.3% of the time over the [test year](https://github.com/Ratthabhumi/DeepTraffic#forecast-results). The week shown did worse, at 83%.
+PyTorch, XGBoost, scikit-learn
 
 [Case study](https://ratthabhumi.github.io/Portfolio/projects/deeptraffic/), [code](https://github.com/Ratthabhumi/DeepTraffic) or [live app](https://deeptraffic.vercel.app)
 
@@ -60,15 +52,13 @@ Forecasts the next hour of highway traffic, and says how wrong the forecast migh
 
 ### Chat_HAND
 
-Lets ChatGPT start jobs on my PC, but only inside a sandbox and only with my approval.
-
 <a href="https://ratthabhumi.github.io/Portfolio/projects/chat-hand/"><picture><source media="(max-width: 1199px)" srcset="assets/chat-hand.webp"><source srcset="assets/chat-hand.webp 2x"><img align="right" src="assets/chat-hand.webp" alt="ChatGPT asks for one job, I approve it on the PC, and only then it runs in a sandbox that can write to one folder."></picture></a>
 
-**My part:** the security rules, the approval model and each milestone.
+Lets ChatGPT start jobs on my PC, but nothing runs until I approve it. Each job stays in a sandbox and can only write to one folder.
 
-**How it works:** a Node.js control plane ties each job to one project, waits for approval, then runs it in a Windows sandbox.
+I use it myself, on one PC. The code is private, and one check in the full test suite still fails.
 
-**Evidence:** the security test suites pass, but one check in the full suite still fails. It is a private prototype for one PC, so the code is closed.
+Node.js, MCP, Windows AppContainer
 
 [Case study](https://ratthabhumi.github.io/Portfolio/projects/chat-hand/)
 
@@ -76,11 +66,10 @@ Lets ChatGPT start jobs on my PC, but only inside a sandbox and only with my app
 
 ## More work
 
-**[-SEED](https://github.com/Ratthabhumi/-SEED)** is a browser survival game in TypeScript. The simulation runs without the renderer, so tests can replay a seed and compare results. It is still in development.
+[-SEED](https://github.com/Ratthabhumi/-SEED), a browser survival game that goes from stone tools to space. Still in development.<br>
+[Bitlocker_Check](https://github.com/Ratthabhumi/Bitlocker_Check), a USB tool that encrypts drive C: and saves proof that it worked.
 
-**[Bitlocker_Check](https://github.com/Ratthabhumi/Bitlocker_Check)** is a PowerShell tool on a USB stick that encrypts drive C: with BitLocker, checks the result and saves the evidence.
-
-## Tools I have used in this work
+## Tools
 
 **Backend and data:** Python, FastAPI, PostgreSQL, Redis<br>
 **Machine learning:** PyTorch, XGBoost, scikit-learn, Tesseract<br>
