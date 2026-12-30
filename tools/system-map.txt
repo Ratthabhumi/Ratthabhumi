@@ -1,0 +1,9 @@
+             INPUT            PROCESS           CHECK            OUTPUT             EVIDENCE
+
+OCR_Center   scan or PDF   -> read each line -> I compare it  -> searchable text -> first reading kept
+
+EIMS         event logs    -> import by USB  -> skip repeats  -> findings        -> source event named
+
+DeepTraffic  hourly counts -> forecast       -> unseen year   -> a range         -> 90.3% inside range
+
+Chat_HAND    approved job  -> run in sandbox -> check changes -> result          -> audit log
