@@ -1,8 +1,8 @@
 <picture><source media="(max-width: 600px)" srcset="assets/header-small.webp"><img src="assets/header.webp" width="100%" alt="I build systems. I prove they work. Ratthabhumi Peansukmanee, Computer Engineering, KMITL, Bangkok."></picture>
 
 **Computer Engineering Student**<br>
-Backend Systems · Infrastructure · Automation<br>
-KMITL · Expected Graduation: April 2027
+Backend Systems | Infrastructure | Automation<br>
+KMITL | Expected Graduation: April 2027
 
 I'm a final-year Computer Engineering student. In 2026 I worked on PC deployment, server prep and network setup 
 at Kanematsu Electronics (Thailand).
