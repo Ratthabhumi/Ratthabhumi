@@ -28,7 +28,7 @@ Python, FastAPI, PostgreSQL
 
 My cooperative education project. When a Windows PC has no network, its event logs are stuck on it. EIMS collects them with a USB stick and shows what went wrong, with a link back to each event.
 
-It's a finished prototype and never ran in production. The dashboard here shows test data.
+It's a finished prototype and never ran in production. The dashboard here shows development data.
 
 FastAPI, PostgreSQL, Redis, Next.js
 
