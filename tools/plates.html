@@ -37,8 +37,8 @@ body { width: 900px; font: var(--text); }
 .gate .stop { background: var(--red); }
 .gate span { color: var(--soft); } .gate .stop span { color: #fff; }
 
-.shot { margin-inline: -24px; overflow: hidden; background: #fcfbf7; }
-.shot img { display: block; width: 1200px; margin: -312px 0 0 -46px; }
+.shot { margin: 0 -24px -24px; overflow: hidden; }
+.shot img { display: block; width: 400px; }
 
 /* Header, one shape for desktop and one for phones. */
 .head { position: relative; background: var(--royal); color: #fff; overflow: hidden; }
@@ -58,7 +58,7 @@ body { width: 900px; font: var(--text); }
 <section class="plate mist ocr" id="ocr-center"><h2>12 lines read. Check the red one first.</h2><div class="page"><div id="scan"><img data-src="scan" alt=""></div></div><p class="source">Lowest confidence, by Tesseract. Synthetic file.</p></section>
 <section class="plate sky" id="deeptraffic"><h2 id="week-title"></h2><div class="week"><svg id="week"></svg></div><p class="source">Vehicles per hour on I-94, last week of 2017</p></section>
 <section class="plate ink" id="chat-hand"><h2>It can ask. Only I can approve.</h2><div class="gate"><div><b>Ask</b><span>ChatGPT names one job</span></div><div class="stop"><b>Approve</b><span>I decide, on the PC</span></div><div><b>Run</b><span>Sandbox, one folder</span></div></div><p class="source">Every step goes into a hash-chained audit log</p></section>
-<section class="plate royal" id="eims"><h2>Each finding has its event</h2><div class="shot"><img data-src="events" alt=""></div><p class="source">EIMS dashboard with a synthetic report</p></section>
+<section class="plate royal" id="eims"><h2>84 logs in one dashboard</h2><div class="shot"><img src="eims-dashboard.png" alt=""></div></section>
 <script>
 window.draw = ({ ocr, week }) => {
   const least = ocr.lines.reduce((m, l, i, a) => (l.score < a[m].score ? i : m), 0);

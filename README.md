@@ -24,11 +24,11 @@ Python, FastAPI, PostgreSQL
 
 ### EIMS
 
-<a href="https://ratthabhumi.github.io/Portfolio/projects/eims/"><picture><source media="(max-width: 1199px)" srcset="assets/eims.webp"><source srcset="assets/eims.webp 2x"><img align="right" src="assets/eims.webp" alt="The EIMS dashboard listing Windows events by event ID and provider. Each row is one finding."></picture></a>
+<a href="https://ratthabhumi.github.io/Portfolio/projects/eims/"><picture><source media="(max-width: 1199px)" srcset="assets/eims.webp"><source srcset="assets/eims.webp 2x"><img align="right" src="assets/eims.webp" alt="The EIMS dashboard: 84 logs analysed, 73 critical errors, a daily trend and a chart of event types."></picture></a>
 
 My cooperative education project. When a Windows PC has no network, its event logs are stuck on it. EIMS collects them with a USB stick and shows what went wrong, with a link back to each event.
 
-It's a finished prototype and never ran in production. The data in the picture is synthetic.
+It's a finished prototype and never ran in production. The dashboard here shows test data.
 
 FastAPI, PostgreSQL, Redis, Next.js
 
