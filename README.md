@@ -50,14 +50,12 @@ I graduate in March to April 2027 and I'm looking for an infrastructure and auto
 
 ## What I work with
 
-| Area | Tools | Where I used them |
-| :-- | :-- | :-- |
-| Backend and data | Python, FastAPI, PostgreSQL, Redis | OCR_Center, EIMS |
-| Machine learning | PyTorch, XGBoost, scikit-learn, Tesseract | DeepTraffic, OCR_Center |
-| Agents and integration | MCP, Node.js, REST APIs, Windows sandboxing | Chat_HAND, OCR_Center |
-| Frontend and games | TypeScript, Next.js, Phaser | EIMS, -SEED |
-| Delivery | Docker Compose, GitHub Actions, pytest, Playwright | OCR_Center, DeepTraffic, -SEED |
-| Infrastructure | Windows Server, PowerShell, Cisco Catalyst, FortiGate | Kanematsu placement |
+- **Backend and data:** Python, FastAPI, PostgreSQL, Redis (OCR_Center, EIMS)
+- **Machine learning:** PyTorch, XGBoost, scikit-learn, Tesseract (DeepTraffic, OCR_Center)
+- **Agents and integration:** MCP, Node.js, REST APIs, Windows sandboxing (Chat_HAND, OCR_Center)
+- **Frontend and games:** TypeScript, Next.js, Phaser (EIMS, -SEED)
+- **Delivery:** Docker Compose, GitHub Actions, pytest, Playwright (OCR_Center, DeepTraffic, -SEED)
+- **Infrastructure:** Windows Server, PowerShell, Cisco Catalyst, FortiGate (Kanematsu placement)
 
 ## What I'm interested in
 
