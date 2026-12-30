@@ -8,7 +8,7 @@ I'm a final-year Computer Engineering student. In 2026 I worked on PC deployment
 
 **[Portfolio and case studies](https://ratthabhumi.github.io/Portfolio/)**, [LinkedIn](https://www.linkedin.com/in/ratthabhumi-peansukmanee/) or [Fastwork](https://fastwork.com/user/hiamew)
 
-## <img src="assets/icons/folder-code.svg" alt="" width="22" align="center"> Selected work
+## <img src="assets/icons/folder-code.svg" alt="" width="22" align="top"> Selected work
 
 ### OCR_Center
 
@@ -40,7 +40,7 @@ My cooperative education project. When a Windows PC has no network, its event lo
 
 ```mermaid
 flowchart LR
-  A["<b>Collect</b><br>A USB tool reads<br>the PC's logs"] --> B["<b>Import</b><br>Another PC loads<br>only new events"] --> C["<b>Explain</b><br>Worst events first,<br>linked to the log"]
+  A["<b>Collect</b><br>A USB tool reads the PC's logs"] --> B["<b>Import</b><br>Another PC loads only new events"] --> C["<b>Explain</b><br>Worst events first, linked to the log"]
   classDef step fill:#1f3fe0,stroke:#1f3fe0,color:#fff
   class A,B,C step
 ```
@@ -92,12 +92,12 @@ A private prototype that I use on one PC. One check in the full test suite still
 
 <br clear="both">
 
-## <img src="assets/icons/layers.svg" alt="" width="22" align="center"> More work
+## <img src="assets/icons/layers.svg" alt="" width="22" align="top"> More work
 
 [-SEED](https://github.com/Ratthabhumi/-SEED), a browser survival game that goes from stone tools to space. Still in development.<br>
 [Bitlocker_Check](https://github.com/Ratthabhumi/Bitlocker_Check), a USB tool that encrypts drive C: and saves proof that it worked.
 
-## <img src="assets/icons/wrench.svg" alt="" width="22" align="center"> Tools
+## <img src="assets/icons/wrench.svg" alt="" width="22" align="top"> Tools
 
 **Backend**<br>
 <img src="assets/badges/python.svg" alt="Python" height="20"> <img src="assets/badges/fastapi.svg" alt="FastAPI" height="20"> <img src="assets/badges/postgresql.svg" alt="PostgreSQL" height="20">
@@ -108,6 +108,6 @@ A private prototype that I use on one PC. One check in the full test suite still
 **Infrastructure**<br>
 <img src="assets/badges/windows-server.svg" alt="Windows Server" height="20"> <img src="assets/badges/powershell.svg" alt="PowerShell" height="20"> <img src="assets/badges/docker-compose.svg" alt="Docker Compose" height="20"> <img src="assets/badges/cisco-catalyst.svg" alt="Cisco Catalyst" height="20">
 
-## <img src="assets/icons/mail.svg" alt="" width="22" align="center"> Contact
+## <img src="assets/icons/mail.svg" alt="" width="22" align="top"> Contact
 
 Hiring for infrastructure or automation? Message me on [LinkedIn](https://www.linkedin.com/in/ratthabhumi-peansukmanee/). For freelance work, use [Fastwork](https://fastwork.com/user/hiamew).
